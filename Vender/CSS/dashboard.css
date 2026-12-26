@@ -19,8 +19,8 @@ html {
 
 body {
   font-family: Arial, Helvetica, sans-serif;
-  background: #f5f7fb;
-  color: #1e293b;
+  background: #ffedd9;
+  color: #3b1306;
 }
 
 a {
@@ -48,7 +48,7 @@ input {
   width: 240px;
   height: 100vh;
 
-  background: #172033;
+  background: #431407;
 
   padding: 22px 14px;
 
@@ -73,7 +73,7 @@ input {
 .logo i {
   display: block;
 
-  color: #3b82f6;
+  color: #ffb067;
 
   font-size: 27px;
 
@@ -91,7 +91,7 @@ input {
 }
 
 .logo p {
-  color: #94a3b8;
+  color: #bf9d8d;
 
   font-size: 10px;
 }
@@ -118,7 +118,7 @@ input {
 
   border-radius: 7px;
 
-  color: #cbd5e1;
+  color: #e1d2cb;
 
   font-size: 12px;
 
@@ -134,7 +134,7 @@ input {
 }
 
 .menu li a:hover {
-  background: #273449;
+  background: #5b2815;
 
   color: #ffffff;
 }
@@ -142,11 +142,11 @@ input {
 /* ---------- Active Menu ---------- */
 
 .menu li.active a {
-  background: #2563eb;
+  background: #d9480f;
 
   color: #ffffff;
 
-  box-shadow: 0 3px 8px rgba(37, 99, 235, 0.18);
+  box-shadow: 0 3px 8px rgba(217, 72, 15, 0.18);
 }
 
 .menu li.active a i {
@@ -160,7 +160,7 @@ input {
 
   padding: 15px 10px;
 
-  background: #222e43;
+  background: #5c2412;
 
   border-radius: 9px;
 
@@ -175,7 +175,7 @@ input {
 
   border-radius: 50%;
 
-  border: 3px solid #3b82f6;
+  border: 3px solid #ffb067;
 
   margin: 0 auto 7px;
 }
@@ -189,7 +189,7 @@ input {
 }
 
 .vendor-card p {
-  color: #94a3b8;
+  color: #bf9d8d;
 
   font-size: 9px;
 
@@ -215,11 +215,11 @@ input {
 }
 
 .sidebar::-webkit-scrollbar-track {
-  background: #172033;
+  background: #431407;
 }
 
 .sidebar::-webkit-scrollbar-thumb {
-  background: #475569;
+  background: #8f3f21;
 
   border-radius: 10px;
 }
@@ -248,7 +248,7 @@ input {
 
   gap: 14px;
 
-  border-bottom: 1px solid #e2e8f0;
+  border-bottom: 1px solid #fbe8d7;
 }
 
 /* ---------- Menu Button ---------- */
@@ -262,11 +262,11 @@ input {
   align-items: center;
   justify-content: center;
 
-  border: 1px solid #e2e8f0;
+  border: 1px solid #fbe8d7;
 
-  background: #ffffff;
+  background: #fffaf5;
 
-  color: #64748b;
+  color: #9b6a54;
 
   border-radius: 7px;
 
@@ -274,9 +274,9 @@ input {
 }
 
 .menu-btn:hover {
-  color: #2563eb;
+  color: #d9480f;
 
-  border-color: #bfdbfe;
+  border-color: #f8dec4;
 }
 
 /* =========================================================
@@ -292,9 +292,9 @@ input {
 
   gap: 8px;
 
-  background: #ffffff;
+  background: #fffaf5;
 
-  border: 1px solid #dfe5ed;
+  border: 1px solid #fae5d2;
 
   border-radius: 6px;
 
@@ -304,13 +304,13 @@ input {
 }
 
 .search-box:focus-within {
-  border-color: #93c5fd;
+  border-color: #f4c79c;
 
-  box-shadow: 0 0 0 2px #eff6ff;
+  box-shadow: 0 0 0 2px #fdf7f1;
 }
 
 .search-box i {
-  color: #94a3b8;
+  color: #bf9d8d;
 
   font-size: 11px;
 }
@@ -324,13 +324,13 @@ input {
 
   background: transparent;
 
-  color: #334155;
+  color: #583d30;
 
   font-size: 10px;
 }
 
 .search-box input::placeholder {
-  color: #94a3b8;
+  color: #bf9d8d;
 }
 
 /* =========================================================
@@ -354,13 +354,13 @@ input {
 
   gap: 7px;
 
-  color: #64748b;
+  color: #9b6a54;
 
   font-size: 10px;
 }
 
 .date i {
-  color: #2563eb;
+  color: #d9480f;
 
   font-size: 12px;
 }
@@ -377,13 +377,13 @@ input {
   align-items: center;
   justify-content: center;
 
-  background: #ffffff;
+  background: #fffaf5;
 
-  border: 1px solid #e2e8f0;
+  border: 1px solid #fbe8d7;
 
   border-radius: 7px;
 
-  color: #64748b;
+  color: #9b6a54;
 
   cursor: pointer;
 
@@ -391,9 +391,9 @@ input {
 }
 
 .notification:hover {
-  color: #2563eb;
+  color: #d9480f;
 
-  border-color: #bfdbfe;
+  border-color: #f8dec4;
 }
 
 .notification-count {
@@ -439,11 +439,11 @@ input {
 
   border-radius: 50%;
 
-  border: 2px solid #dbeafe;
+  border: 2px solid #fbecde;
 }
 
 .profile-info h4 {
-  color: #334155;
+  color: #583d30;
 
   font-size: 10px;
 
@@ -451,13 +451,13 @@ input {
 }
 
 .profile-info span {
-  color: #94a3b8;
+  color: #bf9d8d;
 
   font-size: 8px;
 }
 
 .profile-menu > i {
-  color: #94a3b8;
+  color: #bf9d8d;
 
   font-size: 8px;
 }
@@ -486,13 +486,13 @@ input {
 
   margin-bottom: 15px;
 
-  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  background: linear-gradient(135deg, #c2410c, #dd4f10);
 
   border-radius: 10px;
 
   overflow: hidden;
 
-  box-shadow: 0 5px 15px rgba(37, 99, 235, 0.14);
+  box-shadow: 0 5px 15px rgba(217, 72, 15, 0.14);
 }
 
 /* Decorative circle */
@@ -548,7 +548,7 @@ input {
 }
 
 .banner-content p {
-  color: #dbeafe;
+  color: #f2ebe7;
 
   font-size: 10px;
 }
@@ -579,13 +579,13 @@ input {
 
   padding: 14px;
 
-  background: #ffffff;
+  background: #fffaf5;
 
-  border: 1px solid #e7ebf0;
+  border: 1px solid #fbebdc;
 
   border-radius: 9px;
 
-  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.035);
+  box-shadow: 0 3px 10px rgba(124, 45, 18, 0.035);
 
   transition: all 0.25s ease;
 }
@@ -593,7 +593,7 @@ input {
 .summary-card:hover {
   transform: translateY(-2px);
 
-  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.07);
+  box-shadow: 0 6px 16px rgba(124, 45, 18, 0.07);
 }
 
 /* Summary Icon */
@@ -616,9 +616,9 @@ input {
 /* Blue */
 
 .summary-icon.blue {
-  background: #eff6ff;
+  background: #ffe8d1;
 
-  color: #2563eb;
+  color: #d9480f;
 }
 
 /* Green */
@@ -632,7 +632,7 @@ input {
 /* Orange */
 
 .summary-icon.orange {
-  background: #fff7ed;
+  background: #ffe8d1;
 
   color: #ea580c;
 }
@@ -640,9 +640,9 @@ input {
 /* Purple */
 
 .summary-icon.purple {
-  background: #f5f3ff;
+  background: #ffe8d1;
 
-  color: #7c3aed;
+  color: #d9480f;
 }
 
 /* Summary Content */
@@ -658,13 +658,13 @@ input {
 }
 
 .summary-content span {
-  color: #64748b;
+  color: #9b6a54;
 
   font-size: 9px;
 }
 
 .summary-content strong {
-  color: #1e293b;
+  color: #3b1306;
 
   font-size: 18px;
 
@@ -672,7 +672,7 @@ input {
 }
 
 .summary-content small {
-  color: #94a3b8;
+  color: #bf9d8d;
 
   font-size: 7px;
 }
@@ -686,13 +686,13 @@ input {
 
   margin-bottom: 15px;
 
-  background: #ffffff;
+  background: #fffaf5;
 
-  border: 1px solid #e7ebf0;
+  border: 1px solid #fbebdc;
 
   border-radius: 10px;
 
-  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.035);
+  box-shadow: 0 3px 10px rgba(124, 45, 18, 0.035);
 }
 
 /* Section Heading */
@@ -708,7 +708,7 @@ input {
 }
 
 .section-heading h2 {
-  color: #1e293b;
+  color: #3b1306;
 
   font-size: 14px;
 
@@ -716,7 +716,7 @@ input {
 }
 
 .section-heading p {
-  color: #94a3b8;
+  color: #bf9d8d;
 
   font-size: 9px;
 }
@@ -731,9 +731,9 @@ input {
 
   padding: 7px 10px;
 
-  background: #eff6ff;
+  background: #ffe8d1;
 
-  color: #2563eb;
+  color: #d9480f;
 
   border-radius: 6px;
 
@@ -747,7 +747,7 @@ input {
 }
 
 .view-all-btn:hover {
-  background: #2563eb;
+  background: #d9480f;
 
   color: #ffffff;
 }
@@ -779,11 +779,11 @@ input {
 .bike-table th {
   padding: 10px 9px;
 
-  background: #f8fafc;
+  background: #fffaf5;
 
-  color: #475569;
+  color: #724e3e;
 
-  border-bottom: 1px solid #e2e8f0;
+  border-bottom: 1px solid #fbe8d7;
 
   font-size: 8px;
 
@@ -799,9 +799,9 @@ input {
 .bike-table td {
   padding: 10px 9px;
 
-  color: #64748b;
+  color: #9b6a54;
 
-  border-bottom: 1px solid #f1f5f9;
+  border-bottom: 1px solid #fdf5ed;
 
   font-size: 8px;
 
@@ -813,7 +813,7 @@ input {
 }
 
 .bike-table tbody tr:hover {
-  background: #f8fafc;
+  background: #fffaf5;
 }
 
 /* Bike Name */
@@ -824,7 +824,7 @@ input {
 
   gap: 8px;
 
-  color: #334155;
+  color: #583d30;
 
   font-weight: 600;
 }
@@ -875,9 +875,9 @@ input {
 
   padding: 5px 9px;
 
-  border: 1px solid #2563eb;
+  border: 1px solid #d9480f;
 
-  color: #2563eb;
+  color: #d9480f;
 
   border-radius: 5px;
 
@@ -887,7 +887,7 @@ input {
 }
 
 .table-action:hover {
-  background: #2563eb;
+  background: #d9480f;
 
   color: #ffffff;
 }
@@ -909,11 +909,11 @@ input {
 .booking-table th {
   padding: 10px 9px;
 
-  background: #f8fafc;
+  background: #fffaf5;
 
-  color: #475569;
+  color: #724e3e;
 
-  border-bottom: 1px solid #e2e8f0;
+  border-bottom: 1px solid #fbe8d7;
 
   font-size: 8px;
 
@@ -929,9 +929,9 @@ input {
 .booking-table td {
   padding: 10px 9px;
 
-  color: #64748b;
+  color: #9b6a54;
 
-  border-bottom: 1px solid #f1f5f9;
+  border-bottom: 1px solid #fdf5ed;
 
   font-size: 8px;
 
@@ -943,7 +943,7 @@ input {
 }
 
 .booking-table tbody tr:hover {
-  background: #f8fafc;
+  background: #fffaf5;
 }
 
 /* =========================================================
@@ -975,7 +975,7 @@ input {
 }
 
 .customer-info strong {
-  color: #334155;
+  color: #583d30;
 
   font-size: 8px;
 
@@ -983,7 +983,7 @@ input {
 }
 
 .customer-info span {
-  color: #94a3b8;
+  color: #bf9d8d;
 
   font-size: 7px;
 }
@@ -998,13 +998,13 @@ input {
 
   gap: 5px;
 
-  color: #334155;
+  color: #583d30;
 
   font-weight: 600;
 }
 
 .bike-text i {
-  color: #2563eb;
+  color: #d9480f;
 
   font-size: 9px;
 }
@@ -1060,9 +1060,9 @@ input {
 
   padding: 5px 9px;
 
-  background: #eff6ff;
+  background: #ffe8d1;
 
-  color: #2563eb;
+  color: #d9480f;
 
   border-radius: 5px;
 
@@ -1074,7 +1074,7 @@ input {
 }
 
 .booking-view-btn:hover {
-  background: #2563eb;
+  background: #d9480f;
 
   color: #ffffff;
 }
@@ -1092,9 +1092,9 @@ input {
 
   padding: 15px 0 18px;
 
-  border-top: 1px solid #e2e8f0;
+  border-top: 1px solid #fbe8d7;
 
-  color: #94a3b8;
+  color: #bf9d8d;
 
   font-size: 8px;
 }

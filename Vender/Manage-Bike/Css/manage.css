@@ -8,14 +8,14 @@
 }
 
 body {
-  background: #f4f7fc;
+  background: #ffedd9;
   padding: 40px;
 }
 
 /* Manage-bike  start*/
 .tabular-wrapper {
   width: 100%;
-  background: #fff;
+  background: #fffaf5;
   border-radius: 15px;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
   overflow: hidden;
@@ -26,7 +26,7 @@ Header
 ==========================*/
 
 .table-header {
-  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  background: linear-gradient(135deg, #c2410c, #dd4f10);
   color: #fff;
   padding: 20px 30px;
   display: flex;
@@ -47,7 +47,7 @@ Search Box
 .search-container {
   display: flex;
   align-items: center;
-  background: #fff;
+  background: #fffaf5;
   border-radius: 8px;
   overflow: hidden;
 }
@@ -88,7 +88,7 @@ table {
 }
 
 thead {
-  background: #263238;
+  background: #431407;
   color: #fff;
 }
 
@@ -99,7 +99,7 @@ thead th {
 
 tbody td {
   padding: 15px;
-  border-bottom: 1px solid #eee;
+  border-bottom: 1px solid #fceee0;
 }
 
 tbody tr {
@@ -107,7 +107,7 @@ tbody tr {
 }
 
 tbody tr:hover {
-  background: #f8f9fc;
+  background: #fffaf5;
 }
 
 /*==========================

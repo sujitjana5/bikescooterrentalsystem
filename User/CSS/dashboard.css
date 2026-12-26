@@ -14,8 +14,8 @@ html {
 
 body {
   font-family: Arial, Helvetica, sans-serif;
-  background: #f4f7fb;
-  color: #172b4d;
+  background: #ffedd9;
+  color: #3b1306;
 }
 
 /* =========================================
@@ -30,7 +30,7 @@ body {
   width: 250px;
   height: 100vh;
 
-  background: #0f1f3d;
+  background: #431407;
   color: #ffffff;
 
   display: flex;
@@ -60,7 +60,7 @@ body {
   width: 42px;
   height: 42px;
 
-  background: #1769e0;
+  background: #d9480f;
 
   border-radius: 10px;
 
@@ -78,7 +78,7 @@ body {
 
 .logo-text p {
   font-size: 11px;
-  color: #aab7cc;
+  color: #ceb4a8;
 }
 
 /* =========================================
@@ -103,7 +103,7 @@ body {
 
   border-radius: 8px;
 
-  color: #c8d2e3;
+  color: #e1d1ca;
 
   text-decoration: none;
 
@@ -122,7 +122,7 @@ body {
 }
 
 .sidebar-menu a.active {
-  background: #1769e0;
+  background: #d9480f;
   color: #ffffff;
 }
 
@@ -171,7 +171,7 @@ body {
 .sidebar-user-info p {
   font-size: 10px;
 
-  color: #aab7cc;
+  color: #ceb4a8;
 
   margin-top: 3px;
 }
@@ -211,9 +211,9 @@ body {
 .top-header {
   height: 80px;
 
-  background: #ffffff;
+  background: #fffaf5;
 
-  border-bottom: 1px solid #e5eaf0;
+  border-bottom: 1px solid #fbeada;
 
   display: flex;
   align-items: center;
@@ -237,7 +237,7 @@ body {
 
   cursor: pointer;
 
-  color: #172b4d;
+  color: #3b1306;
 }
 
 /* =========================================
@@ -249,9 +249,9 @@ body {
 
   height: 42px;
 
-  background: #f4f7fb;
+  background: #fff7f0;
 
-  border: 1px solid #e2e8f0;
+  border: 1px solid #fbe8d7;
 
   border-radius: 8px;
 
@@ -264,7 +264,7 @@ body {
 }
 
 .search-box i {
-  color: #7a8799;
+  color: #ad7d66;
 
   font-size: 19px;
 }
@@ -277,13 +277,13 @@ body {
 
   background: transparent;
 
-  color: #172b4d;
+  color: #3b1306;
 
   font-size: 13px;
 }
 
 .search-box input::placeholder {
-  color: #98a3b3;
+  color: #bf9c8c;
 }
 
 /* =========================================
@@ -307,13 +307,13 @@ body {
 
   gap: 8px;
 
-  color: #65748b;
+  color: #9c6b54;
 
   font-size: 13px;
 }
 
 .date i {
-  color: #1769e0;
+  color: #d9480f;
 }
 
 /* Notification */
@@ -326,20 +326,20 @@ body {
 
   border: none;
 
-  background: #f4f7fb;
+  background: #ffe8d1;
 
   border-radius: 50%;
 
   cursor: pointer;
 
-  color: #526173;
+  color: #805845;
 
   font-size: 20px;
 }
 
 .notification-btn:hover {
-  background: #e9f1ff;
-  color: #1769e0;
+  background: #ffe8d1;
+  color: #d9480f;
 }
 
 .notification-dot {
@@ -383,13 +383,13 @@ body {
 
   font-size: 13px;
 
-  color: #172b4d;
+  color: #3b1306;
 }
 
 .profile-menu small {
   display: block;
 
-  color: #8793a5;
+  color: #b58a77;
 
   font-size: 10px;
 
@@ -397,7 +397,7 @@ body {
 }
 
 .profile-menu > i {
-  color: #7d8999;
+  color: #ae7e68;
 
   font-size: 17px;
 }
@@ -419,7 +419,7 @@ body {
 .welcome-banner {
   min-height: 175px;
 
-  background: linear-gradient(135deg, #1769e0, #1554b8);
+  background: linear-gradient(135deg, #c2410c, #dd4f10);
 
   border-radius: 14px;
 
@@ -503,7 +503,7 @@ body {
 }
 
 .summary-card {
-  background: #ffffff;
+  background: #fffaf5;
 
   border-radius: 12px;
 
@@ -514,9 +514,9 @@ body {
 
   gap: 16px;
 
-  border: 1px solid #e9edf3;
+  border: 1px solid #fceee0;
 
-  box-shadow: 0 4px 15px rgba(16, 30, 54, 0.04);
+  box-shadow: 0 4px 15px rgba(124, 45, 18, 0.04);
 }
 
 .summary-icon {
@@ -535,8 +535,8 @@ body {
 }
 
 .summary-icon.blue {
-  background: #e8f1ff;
-  color: #1769e0;
+  background: #ffe8d1;
+  color: #d9480f;
 }
 
 .summary-icon.green {
@@ -545,14 +545,14 @@ body {
 }
 
 .summary-icon.orange {
-  background: #fff3e6;
+  background: #ffe8d1;
   color: #f08a24;
 }
 
 .summary-info span {
   display: block;
 
-  color: #77859a;
+  color: #ac7b65;
 
   font-size: 12px;
 
@@ -562,13 +562,13 @@ body {
 .summary-info h2 {
   font-size: 25px;
 
-  color: #172b4d;
+  color: #3b1306;
 
   margin-bottom: 3px;
 }
 
 .summary-info small {
-  color: #9aa5b5;
+  color: #c09f8f;
 
   font-size: 10px;
 }
@@ -578,9 +578,9 @@ body {
 ========================================= */
 
 .section-card {
-  background: #ffffff;
+  background: #fffaf5;
 
-  border: 1px solid #e8edf3;
+  border: 1px solid #fcede0;
 
   border-radius: 12px;
 
@@ -588,7 +588,7 @@ body {
 
   margin-bottom: 25px;
 
-  box-shadow: 0 4px 15px rgba(16, 30, 54, 0.04);
+  box-shadow: 0 4px 15px rgba(124, 45, 18, 0.04);
 }
 
 /* Section Header */
@@ -604,13 +604,13 @@ body {
 .section-header h2 {
   font-size: 18px;
 
-  color: #172b4d;
+  color: #3b1306;
 
   margin-bottom: 5px;
 }
 
 .section-header h2 i {
-  color: #1769e0;
+  color: #d9480f;
 
   margin-right: 7px;
 }
@@ -618,13 +618,13 @@ body {
 .section-header p {
   font-size: 12px;
 
-  color: #8995a7;
+  color: #b78d79;
 }
 
 .view-all-btn {
   text-decoration: none;
 
-  color: #1769e0;
+  color: #d9480f;
 
   font-size: 12px;
 
@@ -637,7 +637,7 @@ body {
 }
 
 .view-all-btn:hover {
-  color: #0d56bf;
+  color: #b93a0a;
 }
 
 /* =========================================
@@ -657,7 +657,7 @@ body {
 .form-group label {
   display: block;
 
-  color: #4e5d72;
+  color: #7d5543;
 
   font-size: 12px;
 
@@ -667,7 +667,7 @@ body {
 }
 
 .form-group label i {
-  color: #1769e0;
+  color: #d9480f;
 
   margin-right: 4px;
 }
@@ -680,15 +680,15 @@ body {
 
   padding: 0 12px;
 
-  border: 1px solid #dce3ec;
+  border: 1px solid #fae3ce;
 
   border-radius: 7px;
 
   outline: none;
 
-  background: #ffffff;
+  background: #fffaf5;
 
-  color: #344257;
+  color: #5a3e31;
 
   font-size: 12px;
 
@@ -697,9 +697,9 @@ body {
 
 .form-group select:focus,
 .form-group input:focus {
-  border-color: #1769e0;
+  border-color: #d9480f;
 
-  box-shadow: 0 0 0 3px rgba(23, 105, 224, 0.08);
+  box-shadow: 0 0 0 3px rgba(217, 72, 15, 0.08);
 }
 
 .availability-btn {
@@ -711,7 +711,7 @@ body {
 
   border-radius: 7px;
 
-  background: #1769e0;
+  background: #d9480f;
 
   color: #ffffff;
 
@@ -727,7 +727,7 @@ body {
 }
 
 .availability-btn:hover {
-  background: #0d56bf;
+  background: #b93a0a;
 
   transform: translateY(-1px);
 }
@@ -749,13 +749,13 @@ body {
 }
 
 .bike-card {
-  border: 1px solid #e5eaf0;
+  border: 1px solid #fbeada;
 
   border-radius: 10px;
 
   overflow: hidden;
 
-  background: #ffffff;
+  background: #fffaf5;
 
   transition: 0.3s;
 }
@@ -763,7 +763,7 @@ body {
 .bike-card:hover {
   transform: translateY(-4px);
 
-  box-shadow: 0 8px 25px rgba(16, 30, 54, 0.09);
+  box-shadow: 0 8px 25px rgba(124, 45, 18, 0.09);
 }
 
 /* Bike Image */
@@ -775,7 +775,7 @@ body {
 
   overflow: hidden;
 
-  background: #eef2f7;
+  background: #fef2e7;
 }
 
 .bike-image img {
@@ -821,7 +821,7 @@ body {
 }
 
 .bike-details h3 {
-  color: #172b4d;
+  color: #3b1306;
 
   font-size: 16px;
 
@@ -829,7 +829,7 @@ body {
 }
 
 .bike-brand {
-  color: #8490a2;
+  color: #b38773;
 
   font-size: 11px;
 
@@ -837,7 +837,7 @@ body {
 }
 
 .bike-brand i {
-  color: #1769e0;
+  color: #d9480f;
 
   margin-right: 3px;
 }
@@ -849,9 +849,9 @@ body {
 
   padding-bottom: 15px;
 
-  border-bottom: 1px solid #edf0f4;
+  border-bottom: 1px solid #fcf0e5;
 
-  color: #7d899b;
+  color: #ae7f6a;
 
   font-size: 10px;
 }
@@ -864,7 +864,7 @@ body {
 }
 
 .bike-info i {
-  color: #1769e0;
+  color: #d9480f;
 
   font-size: 13px;
 }
@@ -884,11 +884,11 @@ body {
 .price strong {
   font-size: 18px;
 
-  color: #172b4d;
+  color: #3b1306;
 }
 
 .price span {
-  color: #8995a6;
+  color: #b78c78;
 
   font-size: 10px;
 }
@@ -896,7 +896,7 @@ body {
 .book-btn {
   text-decoration: none;
 
-  background: #1769e0;
+  background: #d9480f;
 
   color: #ffffff;
 
@@ -912,7 +912,7 @@ body {
 }
 
 .book-btn:hover {
-  background: #0d56bf;
+  background: #b93a0a;
 }
 
 /* =========================================
@@ -934,7 +934,7 @@ table {
 }
 
 thead {
-  background: #f7f9fc;
+  background: #fff9f4;
 }
 
 th {
@@ -942,7 +942,7 @@ th {
 
   text-align: left;
 
-  color: #65748b;
+  color: #9c6b54;
 
   font-size: 11px;
 
@@ -950,27 +950,27 @@ th {
 
   white-space: nowrap;
 
-  border-bottom: 1px solid #e7ebf0;
+  border-bottom: 1px solid #fbebdc;
 }
 
 td {
   padding: 15px 12px;
 
-  color: #59677b;
+  color: #8a5e4a;
 
   font-size: 11px;
 
-  border-bottom: 1px solid #edf0f4;
+  border-bottom: 1px solid #fcf0e5;
 
   white-space: nowrap;
 }
 
 tbody tr:hover {
-  background: #fafcff;
+  background: #fffcfa;
 }
 
 td strong {
-  color: #263750;
+  color: #3b1306;
 }
 
 /* =========================================
@@ -1018,9 +1018,9 @@ td strong {
 
   padding: 6px 11px;
 
-  background: #eef4ff;
+  background: #ffe8d1;
 
-  color: #1769e0;
+  color: #d9480f;
 
   border-radius: 5px;
 
@@ -1032,7 +1032,7 @@ td strong {
 }
 
 .view-btn:hover {
-  background: #1769e0;
+  background: #d9480f;
 
   color: #ffffff;
 }

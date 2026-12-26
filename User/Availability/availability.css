@@ -14,8 +14,8 @@ html {
 
 body {
   font-family: Arial, Helvetica, sans-serif;
-  background: #f4f7fb;
-  color: #172b4d;
+  background: #ffedd9;
+  color: #3b1306;
 }
 
 /* =========================================
@@ -30,7 +30,7 @@ body {
   width: 250px;
   height: 100vh;
 
-  background: #0f1f3d;
+  background: #431407;
   color: #ffffff;
 
   display: flex;
@@ -60,7 +60,7 @@ body {
   width: 42px;
   height: 42px;
 
-  background: #1769e0;
+  background: #d9480f;
 
   border-radius: 10px;
 
@@ -78,7 +78,7 @@ body {
 
 .logo-text p {
   font-size: 11px;
-  color: #aab7cc;
+  color: #ceb4a8;
 }
 
 /* =========================================
@@ -103,7 +103,7 @@ body {
 
   border-radius: 8px;
 
-  color: #c8d2e3;
+  color: #e1d1ca;
 
   text-decoration: none;
 
@@ -123,7 +123,7 @@ body {
 }
 
 .sidebar-menu a.active {
-  background: #1769e0;
+  background: #d9480f;
 
   color: #ffffff;
 }
@@ -173,7 +173,7 @@ body {
 .sidebar-user-info p {
   font-size: 10px;
 
-  color: #aab7cc;
+  color: #ceb4a8;
 
   margin-top: 3px;
 }
@@ -214,9 +214,9 @@ body {
 .top-header {
   height: 80px;
 
-  background: #ffffff;
+  background: #fffaf5;
 
-  border-bottom: 1px solid #e5eaf0;
+  border-bottom: 1px solid #fbeada;
 
   display: flex;
   align-items: center;
@@ -240,7 +240,7 @@ body {
 
   cursor: pointer;
 
-  color: #172b4d;
+  color: #3b1306;
 }
 
 /* =========================================
@@ -252,9 +252,9 @@ body {
 
   height: 42px;
 
-  background: #f4f7fb;
+  background: #fff7f0;
 
-  border: 1px solid #e2e8f0;
+  border: 1px solid #fbe8d7;
 
   border-radius: 8px;
 
@@ -267,7 +267,7 @@ body {
 }
 
 .search-box i {
-  color: #7a8799;
+  color: #ad7d66;
 
   font-size: 19px;
 }
@@ -281,13 +281,13 @@ body {
 
   background: transparent;
 
-  color: #172b4d;
+  color: #3b1306;
 
   font-size: 13px;
 }
 
 .search-box input::placeholder {
-  color: #98a3b3;
+  color: #bf9c8c;
 }
 
 /* =========================================
@@ -311,13 +311,13 @@ body {
 
   gap: 8px;
 
-  color: #65748b;
+  color: #9c6b54;
 
   font-size: 13px;
 }
 
 .date i {
-  color: #1769e0;
+  color: #d9480f;
 }
 
 /* Notification */
@@ -330,21 +330,21 @@ body {
 
   border: none;
 
-  background: #f4f7fb;
+  background: #ffe8d1;
 
   border-radius: 50%;
 
   cursor: pointer;
 
-  color: #526173;
+  color: #805845;
 
   font-size: 20px;
 }
 
 .notification-btn:hover {
-  background: #e9f1ff;
+  background: #ffe8d1;
 
-  color: #1769e0;
+  color: #d9480f;
 }
 
 .notification-dot {
@@ -388,13 +388,13 @@ body {
 
   font-size: 13px;
 
-  color: #172b4d;
+  color: #3b1306;
 }
 
 .profile-menu small {
   display: block;
 
-  color: #8793a5;
+  color: #b58a77;
 
   font-size: 10px;
 
@@ -402,7 +402,7 @@ body {
 }
 
 .profile-menu > i {
-  color: #7d8999;
+  color: #ae7e68;
 
   font-size: 17px;
 }
@@ -434,13 +434,13 @@ body {
 .page-heading h1 {
   font-size: 26px;
 
-  color: #172b4d;
+  color: #3b1306;
 
   margin-bottom: 7px;
 }
 
 .page-heading p {
-  color: #8995a7;
+  color: #b78d79;
 
   font-size: 13px;
 }
@@ -450,9 +450,9 @@ body {
 ========================================= */
 
 .search-panel {
-  background: #ffffff;
+  background: #fffaf5;
 
-  border: 1px solid #e5eaf0;
+  border: 1px solid #fbeada;
 
   border-radius: 12px;
 
@@ -460,7 +460,7 @@ body {
 
   margin-bottom: 28px;
 
-  box-shadow: 0 4px 15px rgba(16, 30, 54, 0.04);
+  box-shadow: 0 4px 15px rgba(124, 45, 18, 0.04);
 }
 
 /* Search Title */
@@ -479,9 +479,9 @@ body {
   width: 45px;
   height: 45px;
 
-  background: #e8f1ff;
+  background: #ffe8d1;
 
-  color: #1769e0;
+  color: #d9480f;
 
   border-radius: 10px;
 
@@ -495,13 +495,13 @@ body {
 .search-title h2 {
   font-size: 17px;
 
-  color: #172b4d;
+  color: #3b1306;
 
   margin-bottom: 4px;
 }
 
 .search-title p {
-  color: #8995a7;
+  color: #b78d79;
 
   font-size: 11px;
 }
@@ -523,7 +523,7 @@ body {
 .form-group label {
   display: block;
 
-  color: #4e5d72;
+  color: #7d5543;
 
   font-size: 12px;
 
@@ -533,7 +533,7 @@ body {
 }
 
 .form-group label i {
-  color: #1769e0;
+  color: #d9480f;
 
   margin-right: 4px;
 }
@@ -546,15 +546,15 @@ body {
 
   padding: 0 12px;
 
-  border: 1px solid #dce3ec;
+  border: 1px solid #fae3ce;
 
   border-radius: 7px;
 
   outline: none;
 
-  background: #ffffff;
+  background: #fffaf5;
 
-  color: #344257;
+  color: #5a3e31;
 
   font-size: 12px;
 
@@ -563,9 +563,9 @@ body {
 
 .form-group select:focus,
 .form-group input:focus {
-  border-color: #1769e0;
+  border-color: #d9480f;
 
-  box-shadow: 0 0 0 3px rgba(23, 105, 224, 0.08);
+  box-shadow: 0 0 0 3px rgba(217, 72, 15, 0.08);
 }
 
 /* Search Button */
@@ -579,7 +579,7 @@ body {
 
   border-radius: 7px;
 
-  background: #1769e0;
+  background: #d9480f;
 
   color: #ffffff;
 
@@ -595,7 +595,7 @@ body {
 }
 
 .search-btn:hover {
-  background: #0d56bf;
+  background: #b93a0a;
 
   transform: translateY(-1px);
 }
@@ -621,7 +621,7 @@ body {
 .results-header h2 {
   font-size: 19px;
 
-  color: #172b4d;
+  color: #3b1306;
 
   margin-bottom: 5px;
 }
@@ -629,7 +629,7 @@ body {
 .results-header p {
   font-size: 11px;
 
-  color: #8995a7;
+  color: #b78d79;
 }
 
 /* =========================================
@@ -645,7 +645,7 @@ body {
 }
 
 .sort-box label {
-  color: #718096;
+  color: #a9765e;
 
   font-size: 11px;
 
@@ -657,13 +657,13 @@ body {
 
   padding: 0 30px 0 10px;
 
-  border: 1px solid #dce3ec;
+  border: 1px solid #fae3ce;
 
   border-radius: 6px;
 
-  background: #ffffff;
+  background: #fffaf5;
 
-  color: #4b5a70;
+  color: #7a5341;
 
   outline: none;
 
@@ -673,7 +673,7 @@ body {
 }
 
 .sort-box select:focus {
-  border-color: #1769e0;
+  border-color: #d9480f;
 }
 
 /* =========================================
@@ -693,9 +693,9 @@ body {
 ========================================= */
 
 .bike-card {
-  background: #ffffff;
+  background: #fffaf5;
 
-  border: 1px solid #e5eaf0;
+  border: 1px solid #fbeada;
 
   border-radius: 11px;
 
@@ -703,13 +703,13 @@ body {
 
   transition: 0.3s;
 
-  box-shadow: 0 4px 15px rgba(16, 30, 54, 0.04);
+  box-shadow: 0 4px 15px rgba(124, 45, 18, 0.04);
 }
 
 .bike-card:hover {
   transform: translateY(-4px);
 
-  box-shadow: 0 9px 25px rgba(16, 30, 54, 0.1);
+  box-shadow: 0 9px 25px rgba(124, 45, 18, 0.1);
 }
 
 /* =========================================
@@ -723,7 +723,7 @@ body {
 
   overflow: hidden;
 
-  background: #eef2f7;
+  background: #fef2e7;
 }
 
 .bike-image img {
@@ -787,7 +787,7 @@ body {
 }
 
 .bike-title h3 {
-  color: #172b4d;
+  color: #3b1306;
 
   font-size: 17px;
 
@@ -795,7 +795,7 @@ body {
 }
 
 .bike-title p {
-  color: #8a96a8;
+  color: #b68f7c;
 
   font-size: 11px;
 }
@@ -807,9 +807,9 @@ body {
 
   border-radius: 5px;
 
-  background: #eef4ff;
+  background: #ffe8d1;
 
-  color: #1769e0;
+  color: #d9480f;
 
   font-size: 9px;
 
@@ -831,9 +831,9 @@ body {
 
   padding-bottom: 15px;
 
-  border-bottom: 1px solid #edf0f4;
+  border-bottom: 1px solid #fcf0e5;
 
-  color: #7d899b;
+  color: #ae7f6a;
 
   font-size: 10px;
 }
@@ -847,7 +847,7 @@ body {
 }
 
 .bike-info i {
-  color: #1769e0;
+  color: #d9480f;
 
   font-size: 14px;
 }
@@ -869,13 +869,13 @@ body {
 /* Price */
 
 .price strong {
-  color: #172b4d;
+  color: #3b1306;
 
   font-size: 19px;
 }
 
 .price span {
-  color: #8995a7;
+  color: #b78d79;
 
   font-size: 10px;
 }
@@ -893,7 +893,7 @@ body {
 
   border-radius: 6px;
 
-  background: #1769e0;
+  background: #d9480f;
 
   color: #ffffff;
 
@@ -907,7 +907,7 @@ body {
 }
 
 .book-btn:hover {
-  background: #0d56bf;
+  background: #b93a0a;
 
   transform: translateY(-1px);
 }
@@ -921,9 +921,9 @@ body {
 
   text-align: center;
 
-  background: #ffffff;
+  background: #fffaf5;
 
-  border: 1px solid #e5eaf0;
+  border: 1px solid #fbeada;
 
   border-radius: 12px;
 
@@ -938,9 +938,9 @@ body {
 
   margin: 0 auto 15px;
 
-  background: #eef4ff;
+  background: #ffe8d1;
 
-  color: #1769e0;
+  color: #d9480f;
 
   border-radius: 50%;
 
@@ -952,7 +952,7 @@ body {
 }
 
 .no-results h3 {
-  color: #172b4d;
+  color: #3b1306;
 
   font-size: 18px;
 
@@ -960,7 +960,7 @@ body {
 }
 
 .no-results p {
-  color: #8995a7;
+  color: #b78d79;
 
   font-size: 12px;
 }
@@ -970,15 +970,15 @@ body {
 ========================================= */
 
 .footer {
-  background: #ffffff;
+  background: #fffaf5;
 
-  border-top: 1px solid #e5eaf0;
+  border-top: 1px solid #fbeada;
 
   padding: 18px 28px;
 
   text-align: center;
 
-  color: #8995a7;
+  color: #b78d79;
 
   font-size: 11px;
 }

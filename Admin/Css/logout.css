@@ -13,7 +13,7 @@ body {
   align-items: center;
   min-height: 100vh;
 
-  background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+  background: #ffedd9;
 }
 
 /*=========================
@@ -22,7 +22,7 @@ Logout Card
 
 .logout-card {
   width: 420px;
-  background: #fff;
+  background: #fffaf5;
   border-radius: 18px;
   padding: 40px 30px;
   text-align: center;
@@ -73,12 +73,12 @@ Heading
 
 .logout-card h2 {
   font-size: 32px;
-  color: #222;
+  color: #3b1306;
   margin-bottom: 10px;
 }
 
 .logout-card p {
-  color: #666;
+  color: #855b47;
   font-size: 16px;
   line-height: 26px;
   margin-bottom: 30px;
@@ -115,11 +115,11 @@ Buttons
 }
 
 .cancel-btn {
-  background: #6c757d;
+  background: #7a5c4d;
 }
 
 .cancel-btn:hover {
-  background: #495057;
+  background: #5c4033;
 }
 
 /*=========================

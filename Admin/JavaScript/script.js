@@ -75,8 +75,8 @@ if (revenueChart) {
         {
           label: "Revenue",
           data: [12000, 18000, 15000, 22000, 26000, 30000],
-          borderColor: "#ff9800",
-          backgroundColor: "rgba(255,152,0,0.2)",
+          borderColor: "#d9480f",
+          backgroundColor: "rgba(217,72,15,0.2)",
           fill: true,
           tension: 0.4,
         },
@@ -102,12 +102,12 @@ if (bookingChart) {
           label: "Bookings",
           data: [20, 35, 28, 45, 50, 60],
           backgroundColor: [
-            "#ff9800",
-            "#3b82f6",
-            "#10b981",
-            "#ef4444",
-            "#8b5cf6",
+            "#d9480f",
+            "#ffb067",
+            "#7c2d12",
             "#f59e0b",
+            "#9a3412",
+            "#fdba74",
           ],
         },
       ],
@@ -129,7 +129,7 @@ new Chart(bikeChart, {
     datasets: [
       {
         data: [35, 25, 20, 20],
-        backgroundColor: ["#ff9800", "#3b82f6", "#10b981", "#ef4444"],
+        backgroundColor: ["#d9480f", "#ffb067", "#7c2d12", "#f59e0b"],
         borderWidth: 2,
       },
     ],

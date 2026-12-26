@@ -15,9 +15,9 @@
 body {
   font-family: Arial, Helvetica, sans-serif;
 
-  background: linear-gradient(135deg, #eef8ff, #f8fbff);
+  background: #ffedd9;
 
-  color: #1e293b;
+  color: #3b1306;
 
   min-height: 100vh;
 }
@@ -48,13 +48,13 @@ select {
 
   margin: 0 auto;
 
-  background: #ffffff;
+  background: #fffaf5;
 
   border-radius: 16px;
 
   overflow: hidden;
 
-  box-shadow: 0 12px 35px rgba(15, 23, 42, 0.1);
+  box-shadow: 0 12px 35px rgba(124, 45, 18, 0.1);
 }
 
 /* =========================================================
@@ -72,7 +72,7 @@ select {
 
   padding: 20px 22px;
 
-  background: linear-gradient(135deg, #2563eb, #06b6d4);
+  background: linear-gradient(135deg, #c2410c, #dd4f10);
 
   color: #ffffff;
 }
@@ -157,15 +157,15 @@ select {
 
   border-radius: 20px;
 
-  background: #ffffff;
+  background: #fffaf5;
 
-  color: #334155;
+  color: #583d30;
 
   font-size: 11px;
 }
 
 .booking-search input::placeholder {
-  color: #94a3b8;
+  color: #bf9d8d;
 }
 
 /* =========================================================
@@ -181,9 +181,9 @@ select {
 
   padding: 18px 20px;
 
-  background: #f8fafc;
+  background: #fffaf5;
 
-  border-bottom: 1px solid #e2e8f0;
+  border-bottom: 1px solid #fbe8d7;
 }
 
 .filter-group {
@@ -195,7 +195,7 @@ select {
 }
 
 .filter-group label {
-  color: #475569;
+  color: #724e3e;
 
   font-size: 11px;
 
@@ -209,13 +209,13 @@ select {
 
   padding: 0 30px 0 10px;
 
-  border: 1px solid #dbe2ea;
+  border: 1px solid #f9e2cc;
 
   border-radius: 7px;
 
-  background: #ffffff;
+  background: #fffaf5;
 
-  color: #475569;
+  color: #724e3e;
 
   outline: none;
 
@@ -225,9 +225,9 @@ select {
 }
 
 .filter-group select:focus {
-  border-color: #2563eb;
+  border-color: #d9480f;
 
-  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.08);
+  box-shadow: 0 0 0 3px rgba(217, 72, 15, 0.08);
 }
 
 /* Clear filter */
@@ -243,13 +243,13 @@ select {
 
   padding: 0 14px;
 
-  border: 1px solid #cbd5e1;
+  border: 1px solid #f7d5b5;
 
   border-radius: 7px;
 
-  background: #ffffff;
+  background: #fffaf5;
 
-  color: #475569;
+  color: #724e3e;
 
   font-size: 11px;
 
@@ -261,9 +261,9 @@ select {
 }
 
 .clear-filter-btn:hover {
-  background: #2563eb;
+  background: #d9480f;
 
-  border-color: #2563eb;
+  border-color: #d9480f;
 
   color: #ffffff;
 }
@@ -287,7 +287,7 @@ select {
 
   border-collapse: collapse;
 
-  background: #ffffff;
+  background: #fffaf5;
 }
 
 /* Table Header */
@@ -295,7 +295,7 @@ select {
 .booking-table thead th {
   padding: 13px 12px;
 
-  background: #0f172a;
+  background: #431407;
 
   color: #ffffff;
 
@@ -313,11 +313,11 @@ select {
 .booking-table tbody td {
   padding: 13px 12px;
 
-  color: #475569;
+  color: #724e3e;
 
   font-size: 11px;
 
-  border-bottom: 1px solid #e5e7eb;
+  border-bottom: 1px solid #fae7d6;
 
   white-space: nowrap;
 }
@@ -325,13 +325,13 @@ select {
 /* Alternate rows */
 
 .booking-table tbody tr:nth-child(even) td {
-  background: #f8fafc;
+  background: #fffaf5;
 }
 
 /* Hover */
 
 .booking-table tbody tr:hover td {
-  background: #eef6ff;
+  background: #fff6ee;
 }
 
 /* =========================================================
@@ -347,13 +347,13 @@ select {
 }
 
 .customer-info strong {
-  color: #1e293b;
+  color: #3b1306;
 
   font-size: 11px;
 }
 
 .customer-info small {
-  color: #94a3b8;
+  color: #bf9d8d;
 
   font-size: 9px;
 }
@@ -415,7 +415,7 @@ select {
 
   border-radius: 6px;
 
-  background: #2563eb;
+  background: #d9480f;
 
   color: #ffffff;
 
@@ -429,7 +429,7 @@ select {
 }
 
 .view-details-btn:hover {
-  background: #1d4ed8;
+  background: #b93a0a;
 
   transform: translateY(-1px);
 }
@@ -449,7 +449,7 @@ select {
 
   padding: 40px;
 
-  color: #94a3b8;
+  color: #bf9d8d;
 }
 
 .no-bookings i {
@@ -457,7 +457,7 @@ select {
 
   margin-bottom: 10px;
 
-  color: #cbd5e1;
+  color: #e1d2cb;
 }
 
 .no-bookings p {
@@ -481,7 +481,7 @@ select {
 }
 
 .booking-footer p {
-  color: #64748b;
+  color: #9b6a54;
 
   font-size: 11px;
 }
@@ -499,7 +499,7 @@ select {
 
   border-radius: 20px;
 
-  background: linear-gradient(135deg, #ff512f, #dd2476);
+  background: linear-gradient(135deg, #c2410c, #dd4f10);
 
   color: #ffffff;
 

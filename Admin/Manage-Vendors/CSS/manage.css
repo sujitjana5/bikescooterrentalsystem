@@ -8,7 +8,7 @@
 }
 
 body {
-  background: #f4f7fb;
+  background: #ffedd9;
   padding: 30px;
 }
 
@@ -18,7 +18,7 @@ Main Container
 
 .vendor-wrapper {
   width: 100%;
-  background: #fff;
+  background: #fffaf5;
   border-radius: 15px;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
   overflow: hidden;
@@ -29,7 +29,7 @@ Header
 ==========================*/
 
 .vendor-header {
-  background: linear-gradient(135deg, #3f51b5, #5c6bc0);
+  background: linear-gradient(135deg, #c2410c, #dd4f10);
   color: #fff;
   padding: 20px 30px;
 
@@ -61,7 +61,7 @@ Search Box
 .search-container {
   display: flex;
   align-items: center;
-  background: #fff;
+  background: #fffaf5;
   border-radius: 8px;
   overflow: hidden;
 }
@@ -102,7 +102,7 @@ table {
 }
 
 thead {
-  background: #263238;
+  background: #431407;
   color: #fff;
 }
 
@@ -114,7 +114,7 @@ thead th {
 
 tbody td {
   padding: 16px;
-  border-bottom: 1px solid #eee;
+  border-bottom: 1px solid #fceee0;
   vertical-align: middle;
 }
 
@@ -123,7 +123,7 @@ tbody tr {
 }
 
 tbody tr:hover {
-  background: #f8f9fc;
+  background: #fffaf5;
 }
 
 /*==========================
@@ -135,7 +135,7 @@ Vendor Image
   height: 55px;
   border-radius: 50%;
   object-fit: cover;
-  border: 3px solid #3f51b5;
+  border: 3px solid #d9480f;
 }
 
 /*==========================

@@ -19,8 +19,8 @@ html {
 
 body {
   font-family: Arial, Helvetica, sans-serif;
-  background: #f5f7fb;
-  color: #1e293b;
+  background: #ffedd9;
+  color: #3b1306;
 }
 
 a {
@@ -48,7 +48,7 @@ img {
   width: 240px;
   height: 100vh;
 
-  background: #1e293b;
+  background: #431407;
 
   padding: 22px 15px;
 
@@ -73,7 +73,7 @@ img {
 .logo i {
   display: block;
 
-  color: #3b82f6;
+  color: #ffb067;
 
   font-size: 28px;
 
@@ -91,7 +91,7 @@ img {
 }
 
 .logo p {
-  color: #94a3b8;
+  color: #bf9d8d;
 
   font-size: 11px;
 }
@@ -116,7 +116,7 @@ img {
 
   border-radius: 8px;
 
-  color: #cbd5e1;
+  color: #e1d2cb;
 
   font-size: 13px;
 
@@ -132,7 +132,7 @@ img {
 }
 
 .menu li a:hover {
-  background: #334155;
+  background: #6e301a;
 
   color: #ffffff;
 }
@@ -140,7 +140,7 @@ img {
 /* Active Menu */
 
 .menu li.active a {
-  background: #2563eb;
+  background: #d9480f;
 
   color: #ffffff;
 }
@@ -156,7 +156,7 @@ img {
 
   padding: 16px 12px;
 
-  background: #263548;
+  background: #592715;
 
   border-radius: 10px;
 
@@ -173,7 +173,7 @@ img {
 
   border-radius: 50%;
 
-  border: 3px solid #3b82f6;
+  border: 3px solid #ffb067;
 }
 
 .vendor-card h4 {
@@ -185,7 +185,7 @@ img {
 }
 
 .vendor-card p {
-  color: #94a3b8;
+  color: #bf9d8d;
 
   font-size: 10px;
 
@@ -211,11 +211,11 @@ img {
 }
 
 .sidebar::-webkit-scrollbar-track {
-  background: #1e293b;
+  background: #431407;
 }
 
 .sidebar::-webkit-scrollbar-thumb {
-  background: #475569;
+  background: #8f3f21;
 
   border-radius: 10px;
 }
@@ -245,13 +245,13 @@ img {
 
   gap: 20px;
 
-  border-bottom: 1px solid #e2e8f0;
+  border-bottom: 1px solid #fbe8d7;
 }
 
 /* Page Title */
 
 .page-title h1 {
-  color: #1e293b;
+  color: #3b1306;
 
   font-size: 23px;
 
@@ -259,7 +259,7 @@ img {
 }
 
 .page-title p {
-  color: #64748b;
+  color: #9b6a54;
 
   font-size: 12px;
 }
@@ -281,13 +281,13 @@ img {
 
   gap: 8px;
 
-  color: #64748b;
+  color: #9b6a54;
 
   font-size: 12px;
 }
 
 .date i {
-  color: #2563eb;
+  color: #d9480f;
 
   font-size: 14px;
 }
@@ -304,13 +304,13 @@ img {
   align-items: center;
   justify-content: center;
 
-  background: #ffffff;
+  background: #fffaf5;
 
-  border: 1px solid #e2e8f0;
+  border: 1px solid #fbe8d7;
 
   border-radius: 8px;
 
-  color: #64748b;
+  color: #9b6a54;
 
   cursor: pointer;
 
@@ -318,9 +318,9 @@ img {
 }
 
 .notification:hover {
-  color: #2563eb;
+  color: #d9480f;
 
-  border-color: #bfdbfe;
+  border-color: #f8dec4;
 }
 
 .notification-count {
@@ -366,11 +366,11 @@ img {
 
   border-radius: 50%;
 
-  border: 2px solid #dbeafe;
+  border: 2px solid #fbecde;
 }
 
 .profile-info h4 {
-  color: #334155;
+  color: #583d30;
 
   font-size: 12px;
 
@@ -378,13 +378,13 @@ img {
 }
 
 .profile-info span {
-  color: #64748b;
+  color: #9b6a54;
 
   font-size: 10px;
 }
 
 .profile-menu > i {
-  color: #64748b;
+  color: #9b6a54;
 
   font-size: 10px;
 }
@@ -412,13 +412,13 @@ img {
 
   margin-bottom: 20px;
 
-  background: #ffffff;
+  background: #fffaf5;
 
-  border: 1px solid #e5e7eb;
+  border: 1px solid #fae7d6;
 
   border-radius: 14px;
 
-  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.05);
+  box-shadow: 0 4px 15px rgba(124, 45, 18, 0.05);
 }
 
 .profile-header-left {
@@ -444,7 +444,7 @@ img {
 
   border-radius: 50%;
 
-  border: 4px solid #eff6ff;
+  border: 4px solid #fdf7f1;
 }
 
 /* Online Dot */
@@ -468,7 +468,7 @@ img {
 /* Profile Heading */
 
 .profile-heading h2 {
-  color: #1e293b;
+  color: #3b1306;
 
   font-size: 22px;
 
@@ -476,7 +476,7 @@ img {
 }
 
 .profile-heading > p {
-  color: #64748b;
+  color: #9b6a54;
 
   font-size: 12px;
 
@@ -495,19 +495,19 @@ img {
 }
 
 .vendor-meta span {
-  color: #64748b;
+  color: #9b6a54;
 
   font-size: 11px;
 }
 
 .vendor-meta span:first-child i {
-  color: #2563eb;
+  color: #d9480f;
 
   margin-right: 4px;
 }
 
 .vendor-meta strong {
-  color: #334155;
+  color: #583d30;
 }
 
 /* Profile Status */
@@ -545,7 +545,7 @@ img {
 
   padding: 10px 16px;
 
-  background: #2563eb;
+  background: #d9480f;
 
   color: #ffffff;
 
@@ -559,11 +559,11 @@ img {
 }
 
 .edit-profile-btn:hover {
-  background: #1d4ed8;
+  background: #b93a0a;
 
   transform: translateY(-1px);
 
-  box-shadow: 0 5px 12px rgba(37, 99, 235, 0.2);
+  box-shadow: 0 5px 12px rgba(217, 72, 15, 0.2);
 }
 
 /* =========================================================
@@ -587,13 +587,13 @@ img {
 .profile-card {
   padding: 22px;
 
-  background: #ffffff;
+  background: #fffaf5;
 
-  border: 1px solid #e5e7eb;
+  border: 1px solid #fae7d6;
 
   border-radius: 14px;
 
-  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.04);
+  box-shadow: 0 4px 15px rgba(124, 45, 18, 0.04);
 }
 
 /* Card Title */
@@ -608,7 +608,7 @@ img {
 
   margin-bottom: 4px;
 
-  border-bottom: 1px solid #eef2f7;
+  border-bottom: 1px solid #fcf2e8;
 }
 
 /* Title Icon */
@@ -623,9 +623,9 @@ img {
 
   flex-shrink: 0;
 
-  background: #eff6ff;
+  background: #ffe8d1;
 
-  color: #2563eb;
+  color: #d9480f;
 
   border-radius: 8px;
 
@@ -633,7 +633,7 @@ img {
 }
 
 .card-title h3 {
-  color: #1e293b;
+  color: #3b1306;
 
   font-size: 15px;
 
@@ -641,7 +641,7 @@ img {
 }
 
 .card-title p {
-  color: #94a3b8;
+  color: #bf9d8d;
 
   font-size: 10px;
 }
@@ -664,7 +664,7 @@ img {
 
   padding: 13px 0;
 
-  border-bottom: 1px solid #f1f5f9;
+  border-bottom: 1px solid #fdf5ed;
 }
 
 .info-item:last-child {
@@ -683,9 +683,9 @@ img {
 
   flex-shrink: 0;
 
-  background: #f8fafc;
+  background: #fffaf5;
 
-  color: #64748b;
+  color: #9b6a54;
 
   border-radius: 7px;
 
@@ -695,9 +695,9 @@ img {
 }
 
 .info-item:hover .info-icon {
-  background: #eff6ff;
+  background: #ffe8d1;
 
-  color: #2563eb;
+  color: #d9480f;
 }
 
 /* Info Content */
@@ -712,13 +712,13 @@ img {
 }
 
 .info-content span {
-  color: #94a3b8;
+  color: #bf9d8d;
 
   font-size: 10px;
 }
 
 .info-content strong {
-  color: #334155;
+  color: #583d30;
 
   font-size: 12px;
 
@@ -748,9 +748,9 @@ img {
 .account-item {
   padding: 14px;
 
-  background: #f8fafc;
+  background: #fffaf5;
 
-  border: 1px solid #eef2f7;
+  border: 1px solid #fcf2e8;
 
   border-radius: 9px;
 
@@ -758,15 +758,15 @@ img {
 }
 
 .account-item:hover {
-  border-color: #dbeafe;
+  border-color: #fbecde;
 
-  background: #f8fbff;
+  background: #fffbf8;
 }
 
 .account-item span {
   display: block;
 
-  color: #94a3b8;
+  color: #bf9d8d;
 
   font-size: 10px;
 
@@ -776,7 +776,7 @@ img {
 .account-item strong {
   display: block;
 
-  color: #334155;
+  color: #583d30;
 
   font-size: 12px;
 
@@ -812,9 +812,9 @@ img {
 
   padding: 18px 0;
 
-  border-top: 1px solid #e2e8f0;
+  border-top: 1px solid #fbe8d7;
 
-  color: #94a3b8;
+  color: #bf9d8d;
 
   font-size: 10px;
 }

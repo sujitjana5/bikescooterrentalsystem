@@ -8,7 +8,7 @@
 }
 
 body {
-  background: linear-gradient(135deg, #eef2f7, #d9e7ff);
+  background: #ffedd9;
   padding: 35px;
 }
 
@@ -20,7 +20,7 @@ body {
   width: 100%;
   max-width: 1400px;
   margin: auto;
-  background: #fff;
+  background: #fffaf5;
   border-radius: 18px;
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
   overflow: hidden;
@@ -31,7 +31,7 @@ body {
 =========================== */
 
 .user-header {
-  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  background: linear-gradient(135deg, #c2410c, #dd4f10);
   color: #fff;
   padding: 22px 30px;
   display: flex;
@@ -62,7 +62,7 @@ body {
 
 .search-box {
   display: flex;
-  background: #fff;
+  background: #fffaf5;
   border-radius: 50px;
   overflow: hidden;
 }
@@ -76,7 +76,7 @@ body {
 }
 
 .search-box button {
-  background: #00b894;
+  background: #ff9800;
   border: none;
   color: #fff;
   padding: 12px 18px;
@@ -85,7 +85,7 @@ body {
 }
 
 .search-box button:hover {
-  background: #00997a;
+  background: #e68900;
 }
 
 /* ===========================
@@ -103,7 +103,7 @@ table {
 }
 
 thead {
-  background: #34495e;
+  background: #76341c;
   color: #fff;
 }
 
@@ -115,15 +115,15 @@ thead th {
 
 tbody td {
   padding: 15px;
-  border-bottom: 1px solid #ececec;
+  border-bottom: 1px solid #fbebdd;
 }
 
 tbody tr:nth-child(even) {
-  background: #f9fbff;
+  background: #fffcf9;
 }
 
 tbody tr:hover {
-  background: #eef7ff;
+  background: #fff6ee;
   transition: 0.3s;
 }
 
@@ -136,7 +136,7 @@ tbody tr:hover {
   height: 55px;
   border-radius: 50%;
   object-fit: cover;
-  border: 3px solid #00b894;
+  border: 3px solid #d9480f;
 }
 
 /* ===========================
@@ -145,7 +145,7 @@ tbody tr:hover {
 
 tbody td:nth-child(6) {
   font-weight: 600;
-  color: #2980b9;
+  color: #d9480f;
 }
 
 /* ===========================
@@ -153,7 +153,7 @@ tbody td:nth-child(6) {
 =========================== */
 
 tbody td:last-child {
-  color: #777;
+  color: #9b6a53;
   font-weight: 500;
 }
 
@@ -167,7 +167,7 @@ tbody td:last-child {
 }
 
 .back-btn {
-  background: linear-gradient(135deg, #ff6a00, #ee0979);
+  background: linear-gradient(135deg, #c2410c, #dd4f10);
   color: #fff;
   border: none;
   padding: 13px 30px;

@@ -10,7 +10,7 @@
 
 body {
   font-family: Arial, Helvetica, sans-serif;
-  background: #f4f7fb;
+  background: #ffedd9;
   min-height: 100vh;
 }
 
@@ -36,7 +36,7 @@ body {
   width: 100%;
   max-width: 480px;
 
-  background: #ffffff;
+  background: #fffaf5;
 
   padding: 45px 35px;
 
@@ -61,9 +61,9 @@ body {
   justify-content: center;
   align-items: center;
 
-  background: #eaf2ff;
+  background: #ffe8d1;
 
-  color: #1769e0;
+  color: #d9480f;
 
   border-radius: 50%;
 
@@ -75,7 +75,7 @@ body {
 ================================ */
 
 .logout-card h1 {
-  color: #172b4d;
+  color: #3b1306;
 
   font-size: 28px;
 
@@ -87,7 +87,7 @@ body {
 ================================ */
 
 .logout-card p {
-  color: #6b7280;
+  color: #996952;
 
   font-size: 15px;
 
@@ -135,13 +135,13 @@ body {
 /* Login Again */
 
 .login-btn {
-  background: #1769e0;
+  background: #d9480f;
 
   color: #ffffff;
 }
 
 .login-btn:hover {
-  background: #0d56bf;
+  background: #b93a0a;
 
   transform: translateY(-2px);
 }
@@ -149,13 +149,13 @@ body {
 /* Home */
 
 .home-btn {
-  background: #eef2f7;
+  background: #ffe8d1;
 
-  color: #172b4d;
+  color: #3b1306;
 }
 
 .home-btn:hover {
-  background: #dfe6ee;
+  background: #feeddc;
 
   transform: translateY(-2px);
 }

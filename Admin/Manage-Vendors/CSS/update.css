@@ -8,7 +8,7 @@
 }
 
 body {
-  background: #eef4ff;
+  background: #ffedd9;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -26,7 +26,7 @@ Container
 }
 
 .card {
-  background: #fff;
+  background: #fffaf5;
   border-radius: 15px;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
   overflow: hidden;
@@ -37,7 +37,7 @@ Header
 ==========================*/
 
 .card-header {
-  background: linear-gradient(135deg, #1565c0, #42a5f5);
+  background: linear-gradient(135deg, #c2410c, #dd4f10);
   color: #fff;
   padding: 20px;
   display: flex;
@@ -81,7 +81,7 @@ Profile Image
   width: 150px;
   height: 150px;
   border-radius: 50%;
-  border: 4px solid #2196f3;
+  border: 4px solid #d9480f;
   object-fit: cover;
   margin-bottom: 15px;
 }
@@ -102,7 +102,7 @@ Input Fields
   display: block;
   margin-bottom: 8px;
   font-weight: 600;
-  color: #333;
+  color: #3b1306;
 }
 
 .input-group input,
@@ -110,7 +110,7 @@ Input Fields
 .input-group select {
   width: 100%;
   padding: 12px 15px;
-  border: 1px solid #ccc;
+  border: 1px solid #f5cba3;
   border-radius: 8px;
   outline: none;
   font-size: 15px;
@@ -120,8 +120,8 @@ Input Fields
 .input-group input:focus,
 .input-group textarea:focus,
 .input-group select:focus {
-  border-color: #2196f3;
-  box-shadow: 0 0 8px rgba(33, 150, 243, 0.3);
+  border-color: #d9480f;
+  box-shadow: 0 0 8px rgba(217, 72, 15, 0.3);
 }
 
 textarea {
@@ -152,11 +152,11 @@ Buttons
 }
 
 .update-btn {
-  background: #1565c0;
+  background: #d9480f;
 }
 
 .update-btn:hover {
-  background: #0d47a1;
+  background: #b93a0a;
 }
 
 .reset-btn {
@@ -168,11 +168,11 @@ Buttons
 }
 
 .back-btn {
-  background: #6c757d;
+  background: #7a5c4d;
 }
 
 .back-btn:hover {
-  background: #495057;
+  background: #5c4033;
 }
 
 /*==========================

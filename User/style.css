@@ -14,9 +14,9 @@
 
  }
  :root{
-   --main-color:#FDA403;
+   --main-color:#d9480f;
    --second-color:#90D26D;
-   --text-color:#444;
+   --text-color:#5f4329;
    --gradient:linear-gradient(#fe5b3d,#ffac38);
 
  }
@@ -33,7 +33,10 @@
   border-radius:5rem;
    
  }
- section{
+ body{
+   background: #ffedd9;
+ }
+section{
 padding: 50px 100px;
  }
 
@@ -47,7 +50,7 @@ padding: 50px 100px;
    display: flex;
    align-items: center;
    justify-content: space-between;
-   background-color: #eeeff1;
+   background: linear-gradient(135deg, #c2410c, #dd4f10);
    padding: 15px 100px;
  }
  .logo img{
@@ -63,14 +66,14 @@ padding: 50px 100px;
  .navbar a{
    font-size: 1rem;
    padding:10px 20px;
-   color: var(--text-color);
+   color: #fff;
    font-weight: 500;
  }
  .navbar a::after{
    content: "";
    width: 0;
    height:3px;
-   background:var(--gradient);
+   background:#ffe0bd;
    position: absolute;
    bottom: -4px;
    left:0;
@@ -90,7 +93,7 @@ padding: 50px 100px;
  }
  .header-btn a{
    padding: 10px;
-   color:var(--text-color);
+   color:#fff;
    font-weight:500;
 
  }
@@ -138,7 +141,7 @@ padding: 50px 100px;
   position: absolute;
   bottom: 4rem;
   left: 100px;
-  background: #ffffff;
+  background: #fffaf5;
   padding: 10px;
   border-radius: 0.5rem;
 }
@@ -155,7 +158,7 @@ padding: 50px 100px;
   padding: 7px;
   outline: none;
   border:none;
-  background-color: #eeeff1;
+  background-color: #feefe1;
   border-radius: 0.5rem;
   font-size: 1rem;
 }
@@ -164,7 +167,7 @@ padding: 50px 100px;
   padding:7px 34px;
   border: #ffac38;
   border-radius: 0.5rem;
-  background: #fff;
+  background: #fffaf5;
   font-size: 1rem;
   font-weight: 500;
 }
@@ -196,7 +199,7 @@ padding: 50px 100px;
 .ride-container .box .bx{
   font-size: 34px;
   padding: 10px;
-  background: #eeeff1;
+  background: #feefe1;
   border-radius: 0.5rem;
   color: var(--second-color);
 }
@@ -257,7 +260,7 @@ padding: 50px 100px;
 .services-container .box .btn{
   display: flex;
   justify-content: center;
-  background-color: #474fa0;
+  background-color: #b93a0a;
   color: #fff;
   padding:10px;
   border-radius: 0.5rem;
@@ -292,7 +295,7 @@ padding: 50px 100px;
 }
 .about-text .btn{
   padding: 10px 20px;
-  background: #474fa0;
+  background: #b93a0a;
   color: #FFF;
   border-radius: 0.5rem;
 
@@ -358,7 +361,7 @@ padding: 50px 100px;
 
 }
 .social a{
-  color: #474fa0;
+  color: #b93a0a;
   padding: 10px;
   font-size: 21px;
 

@@ -8,7 +8,7 @@
 }
 
 body {
-  background: linear-gradient(135deg, #eef8ff, #f7fcff);
+  background: #ffedd9;
   padding: 35px;
 }
 
@@ -21,7 +21,7 @@ Booking Wrapper
   max-width: 1400px;
   margin: auto;
 
-  background: #fff;
+  background: #fffaf5;
 
   border-radius: 18px;
 
@@ -39,7 +39,7 @@ Header
   justify-content: space-between;
   align-items: center;
 
-  background: linear-gradient(135deg, #0093e9, #00c9a7);
+  background: linear-gradient(135deg, #c2410c, #dd4f10);
 
   color: #fff;
 
@@ -69,7 +69,7 @@ Search Box
 
 .search-box {
   display: flex;
-  background: #fff;
+  background: #fffaf5;
 
   border-radius: 50px;
 
@@ -123,7 +123,7 @@ table {
 }
 
 thead {
-  background: #0f172a;
+  background: #431407;
 
   color: #fff;
 }
@@ -137,15 +137,15 @@ thead th {
 tbody td {
   padding: 16px;
 
-  border-bottom: 1px solid #eee;
+  border-bottom: 1px solid #fceee0;
 }
 
 tbody tr:nth-child(even) {
-  background: #f8fbff;
+  background: #fffbf8;
 }
 
 tbody tr:hover {
-  background: #eef8ff;
+  background: #fff6ee;
 
   transition: 0.3s;
 }
@@ -197,7 +197,7 @@ View Button
 .view-btn {
   text-decoration: none;
 
-  background: #0093e9;
+  background: #d9480f;
 
   color: #fff;
 
@@ -209,7 +209,7 @@ View Button
 }
 
 .view-btn:hover {
-  background: #0077cc;
+  background: #b93a0a;
 }
 
 /*=========================
@@ -225,7 +225,7 @@ Buttons
 .back-btn {
   border: none;
 
-  background: linear-gradient(135deg, #ff512f, #dd2476);
+  background: linear-gradient(135deg, #c2410c, #dd4f10);
 
   color: #fff;
 

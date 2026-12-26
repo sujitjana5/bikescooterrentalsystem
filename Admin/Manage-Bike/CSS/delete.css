@@ -6,7 +6,7 @@
 }
 
 body {
-  background: #f4f7fc;
+  background: #ffedd9;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -15,7 +15,7 @@ body {
 
 .delete-card {
   width: 430px;
-  background: #fff;
+  background: #fffaf5;
   padding: 30px;
   border-radius: 15px;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
@@ -24,7 +24,7 @@ body {
 
 .delete-card h2 {
   margin-bottom: 20px;
-  color: #222;
+  color: #3b1306;
 }
 
 .delete-card img {
@@ -34,12 +34,12 @@ body {
 
 .delete-card p {
   font-size: 16px;
-  color: #555;
+  color: #6e4c3b;
   margin-bottom: 15px;
 }
 
 .bike-details {
-  background: #f8f9fa;
+  background: #fff9f3;
   padding: 15px;
   border-radius: 10px;
   text-align: left;
@@ -73,7 +73,7 @@ body {
 }
 
 .cancel-btn {
-  background: #2563eb;
+  background: #7a5c4d;
   color: #fff;
   border: none;
   padding: 12px 25px;
@@ -84,5 +84,5 @@ body {
 }
 
 .cancel-btn:hover {
-  background: #1d4ed8;
+  background: #5c4033;
 }

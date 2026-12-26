@@ -8,7 +8,7 @@
 }
 
 body {
-  background: #fff5f5;
+  background: #ffedd9;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -23,7 +23,7 @@ Delete Card
 .delete-card {
   width: 100%;
   max-width: 650px;
-  background: #fff;
+  background: #fffaf5;
   border-radius: 15px;
   overflow: hidden;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
@@ -70,7 +70,7 @@ Warning
 }
 
 .warning p {
-  color: #555;
+  color: #6e4c3b;
   font-size: 16px;
 }
 
@@ -94,11 +94,11 @@ Vendor Profile
 
 .vendor-profile h3 {
   font-size: 24px;
-  color: #333;
+  color: #3b1306;
 }
 
 .vendor-profile span {
-  color: #777;
+  color: #9b6a53;
   font-size: 15px;
 }
 
@@ -109,7 +109,7 @@ Vendor Details
 .vendor-details {
   width: 85%;
   margin: 20px auto;
-  background: #fafafa;
+  background: #fffaf5;
   border-radius: 10px;
   padding: 20px;
 }
@@ -117,7 +117,7 @@ Vendor Details
 .vendor-details p {
   margin: 12px 0;
   font-size: 16px;
-  color: #444;
+  color: #583d30;
 }
 
 .vendor-details strong {
@@ -165,11 +165,11 @@ Buttons
 }
 
 .back-btn {
-  background: #6c757d;
+  background: #7a5c4d;
 }
 
 .back-btn:hover {
-  background: #495057;
+  background: #5c4033;
 }
 
 /*=========================

@@ -6,7 +6,7 @@
 }
 
 body {
-  background: #f5f7fb;
+  background: #ffedd9;
 }
 
 /* Sidebar */
@@ -17,7 +17,7 @@ body {
   left: 0;
   width: 260px;
   height: 100vh;
-  background: #1e293b;
+  background: #431407;
   color: #fff;
   transition: 0.4s;
   overflow: auto;
@@ -37,7 +37,7 @@ body {
 }
 
 .logo i {
-  color: #ffb534;
+  color: #ffb067;
   font-size: 34px;
 }
 
@@ -56,7 +56,7 @@ body {
   display: flex;
   align-items: center;
   gap: 15px;
-  color: #dcdcdc;
+  color: #e6d8d2;
   text-decoration: none;
   padding: 15px;
   border-radius: 10px;
@@ -72,7 +72,7 @@ body {
 /* Hover */
 
 .menu li:hover a {
-  background: #ffb534;
+  background: #d9480f;
   color: #fff;
   transform: translateX(5px);
 }
@@ -80,7 +80,7 @@ body {
 /* Active */
 
 .menu .active a {
-  background: #ffb534;
+  background: #d9480f;
   color: #fff;
 }
 
@@ -106,7 +106,7 @@ body {
 }
 
 .sidebar::-webkit-scrollbar-thumb {
-  background: #ffb534;
+  background: #d9480f;
   border-radius: 10px;
 }
 
@@ -121,7 +121,7 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background: #fff;
+  background: #fffaf5;
   padding: 18px 25px;
   border-radius: 12px;
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
@@ -136,11 +136,11 @@ body {
 
 .header-title h2 {
   font-size: 28px;
-  color: #222;
+  color: #3b1306;
 }
 
 .header-title span {
-  color: #888;
+  color: #ac7b64;
   font-size: 14px;
 }
 
@@ -155,7 +155,7 @@ body {
 .search-box {
   display: flex;
   align-items: center;
-  background: #f5f5f5;
+  background: #fef5ec;
   padding: 10px 15px;
   border-radius: 30px;
 }
@@ -169,7 +169,7 @@ body {
 }
 
 .search-box i {
-  color: #666;
+  color: #855b47;
 }
 
 /* Notification */
@@ -177,7 +177,7 @@ body {
 .notification {
   position: relative;
   font-size: 24px;
-  color: #555;
+  color: #6e4c3b;
   cursor: pointer;
 }
 
@@ -208,16 +208,16 @@ body {
   width: 50px;
   height: 50px;
   border-radius: 50%;
-  border: 3px solid #ffb534;
+  border: 3px solid #d9480f;
 }
 
 .profile-info h4 {
-  color: #222;
+  color: #3b1306;
 }
 
 .profile-info span {
   font-size: 13px;
-  color: #777;
+  color: #9b6a53;
 }
 
 @media (max-width: 900px) {
@@ -309,11 +309,11 @@ Dashboard Cards
 /* Card Colors */
 
 .users {
-  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  background: linear-gradient(135deg, #c2410c, #dd4f10);
 }
 
 .bikes {
-  background: linear-gradient(135deg, #10b981, #059669);
+  background: linear-gradient(135deg, #9a3412, #7c2d12);
 }
 
 .booking {
@@ -321,7 +321,7 @@ Dashboard Cards
 }
 
 .revenue {
-  background: linear-gradient(135deg, #ef4444, #dc2626);
+  background: linear-gradient(135deg, #6b210c, #431407);
 }
 
 /*=========================
@@ -329,7 +329,7 @@ Booking Table
 ==========================*/
 
 .tabular--wrapper {
-  background: #fff;
+  background: #fffaf5;
 
   padding: 25px;
 
@@ -353,11 +353,11 @@ Booking Table
 .table-header h2 {
   font-size: 24px;
 
-  color: #333;
+  color: #3b1306;
 }
 
 .add-btn {
-  background: #ffb534;
+  background: #d9480f;
 
   color: #fff;
 
@@ -375,7 +375,7 @@ Booking Table
 }
 
 .add-btn:hover {
-  background: #e59d00;
+  background: #b93a0a;
 }
 
 .table-container {
@@ -389,7 +389,7 @@ table {
 }
 
 thead {
-  background: #1e293b;
+  background: #431407;
 
   color: #fff;
 }
@@ -403,7 +403,7 @@ thead th {
 tbody td {
   padding: 15px;
 
-  border-bottom: 1px solid #eee;
+  border-bottom: 1px solid #fceee0;
 }
 
 tbody tr {
@@ -411,7 +411,7 @@ tbody tr {
 }
 
 tbody tr:hover {
-  background: #f7f7f7;
+  background: #fff7ef;
 }
 
 /* Status */
@@ -461,7 +461,7 @@ tbody tr:hover {
 }
 
 .view-btn {
-  background: #2563eb;
+  background: #d9480f;
 
   color: #fff;
 }
@@ -479,7 +479,7 @@ tbody tr:hover {
 }
 
 .view-btn:hover {
-  background: #1d4ed8;
+  background: #b93a0a;
 }
 
 .edit-btn:hover {
@@ -502,7 +502,7 @@ tbody tr:hover {
 }
 
 .chart-card {
-  background: #fff;
+  background: #fffaf5;
   padding: 20px;
   border-radius: 12px;
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
@@ -528,7 +528,7 @@ tbody tr:hover {
 }
 
 .stats-card{
-    background:#fff;
+    background:#fffaf5;
     border-radius:12px;
     padding:20px;
     box-shadow:0 5px 15px rgba(0,0,0,.1);
@@ -550,7 +550,7 @@ tbody tr:hover {
   display: flex;
   justify-content: space-between;
   padding: 12px;
-  background: #f5f7fb;
+  background: #fff8f1;
   border-radius: 8px;
 }
 
@@ -565,11 +565,11 @@ tbody tr:hover {
 
 .mini-table td {
   padding: 12px;
-  border-bottom: 1px solid #eee;
+  border-bottom: 1px solid #fceee0;
 }
 
 .review {
-  background: #f5f7fb;
+  background: #fff8f1;
   padding: 15px;
   margin-bottom: 15px;
   border-radius: 8px;
