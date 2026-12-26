@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Verify OTP</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+      }
+
+      body {
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+          url("alexey-malakhov-LZVkAbIw74Q-unsplash.jpg");
+        background-size: cover;
+        background-position: center;
+      }
+
+      /* OTP Card */
+
+      .otp-card {
+        width: 100%;
+        max-width: 450px;
+        background: #fff;
+        padding: 40px;
+        border-radius: 18px;
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+        position: relative;
+        animation: popup 0.5s ease;
+      }
+
+      @keyframes popup {
+        from {
+          opacity: 0;
+          transform: translateY(40px);
+        }
+
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      /* Close Button */
+
+      .close-btn {
+        position: absolute;
+        top: 15px;
+        right: 20px;
+        font-size: 32px;
+        cursor: pointer;
+        color: #666;
+        transition: 0.3s;
+      }
+
+      .close-btn:hover {
+        color: #ffb534;
+        transform: rotate(90deg);
+      }
+
+      /* Logo */
+
+      .logo {
+        text-align: center;
+        font-size: 40px;
+        font-weight: 700;
+        color: #ffb534;
+        margin-bottom: 10px;
+      }
+
+      /* Heading */
+
+      .otp-card h2 {
+        text-align: center;
+        font-size: 32px;
+        margin-bottom: 10px;
+        color: #222;
+      }
+
+      .otp-card p {
+        text-align: center;
+        color: #666;
+        margin-bottom: 30px;
+        line-height: 1.6;
+      }
+
+      .otp-text {
+        text-align: center;
+        color: #666;
+        line-height: 1.7;
+        margin-bottom: 25px;
+      }
+
+      /* OTP Input */
+
+      .otp-box {
+        display: flex;
+        justify-content: center;
+        gap: 12px;
+        margin-bottom: 30px;
+      }
+
+      .otp-box input {
+        width: 55px;
+        height: 60px;
+        border: 1px solid #ccc;
+        border-radius: 10px;
+        text-align: center;
+        font-size: 24px;
+        font-weight: 600;
+        outline: none;
+        transition: 0.3s;
+      }
+
+      .otp-box input:focus {
+        border-color: #ffb534;
+        box-shadow: 0 0 8px rgba(255, 181, 52, 0.3);
+      }
+
+      /* Timer */
+      #timer {
+        text-align: center;
+        color: #666;
+        font-size: 14px;
+        margin-bottom: 20px;
+      }
+
+      #timer span {
+        color: #ffb534;
+        font-weight: 600;
+      }
+      /* Button */
+
+      .btn {
+        width: 100%;
+        height: 50px;
+        border: none;
+        border-radius: 8px;
+        background: #ffb534;
+        color: #fff;
+        font-size: 16px;
+        font-weight: 500;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      .btn:hover {
+        background: #e79c00;
+        transform: translateY(-3px);
+        box-shadow: 0 10px 20px rgba(255, 181, 52, 0.35);
+      }
+
+      /* Resend */
+
+      .resend {
+        margin-top: 25px;
+        text-align: center;
+      }
+
+      .resend p {
+        margin-bottom: 8px;
+        color: #666;
+      }
+      .resend a {
+        display: inline-block;
+        color: #474fa0;
+        font-weight: 600;
+        text-decoration: none;
+      }
+
+      .resend a:hover {
+        color: #ffb534;
+      }
+      /* Change Email */
+      .change-email {
+        margin-top: 20px;
+        text-align: center;
+      }
+
+      .change-email a {
+        color: #666;
+        text-decoration: none;
+        font-size: 14px;
+      }
+
+      .change-email a:hover {
+        color: #ffb534;
+      }
+
+      /* Responsive */
+
+      @media (max-width: 500px) {
+        .otp-card {
+          margin: 20px;
+          padding: 30px 20px;
+        }
+
+        .otp-box {
+          gap: 8px;
+        }
+
+        .otp-box input {
+          width: 45px;
+          height: 50px;
+          font-size: 20px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="otp-card">
+      <span class="close-btn" id="closeBtn">&times;</span>
+      <div class="logo">Ridex</div>
+      <h2>Verify OTP</h2>
+      <p class="otp-text">
+        Enter the <strong>6-digit OTP</strong> sent to your registered email
+        address.
+      </p>
+
+      <!-- OTP Form -->
+      <form id="otpForm">
+        <div class="otp-box">
+          <input type="text" maxlength="1" inputmode="numeric" required />
+          <input type="text" maxlength="1" inputmode="numeric" required />
+          <input type="text" maxlength="1" inputmode="numeric" required />
+          <input type="text" maxlength="1" inputmode="numeric" required />
+          <input type="text" maxlength="1" inputmode="numeric" required />
+          <input type="text" maxlength="1" inputmode="numeric" required />
+        </div>
+
+        <p id="timer">OTP expires in <span>02:00</span></p>
+
+        <button class="btn" type="submit">Verify OTP</button>
+      </form>
+      <div class="resend">
+        <p>Didn't receive the OTP?</p>
+        <a href="#" id="resendOTP"> Resend OTP </a>
+      </div>
+
+      <div class="change-email">
+        <a href="ForgotPassword.html"> Change Email Address </a>
+      </div>
+    </div>
+
+    <script>
+      // Close Button
+      document
+        .getElementById("closeBtn")
+        .addEventListener("click", function () {
+          window.location.href = "ForgotPassword.html";
+        });
+
+      // OTP Input
+      const inputs = document.querySelectorAll(".otp-box input");
+
+      inputs.forEach((input, index) => {
+        // Only allow numbers
+        input.addEventListener("input", function () {
+          this.value = this.value.replace(/[^0-9]/g, "");
+
+          if (this.value.length === 1 && index < inputs.length - 1) {
+            inputs[index + 1].focus();
+          }
+        });
+
+        // Backspace
+        input.addEventListener("keydown", function (e) {
+          if (e.key === "Backspace" && this.value === "" && index > 0) {
+            inputs[index - 1].focus();
+          }
+        });
+      });
+
+      // Verify OTP
+      document
+        .getElementById("otpForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          let otp = "";
+
+          inputs.forEach((input) => {
+            otp += input.value;
+          });
+
+          if (otp.length !== 6) {
+            alert("Please enter the complete 6-digit OTP.");
+
+            return;
+          }
+
+          alert("OTP Verified Successfully!");
+
+          window.location.href = "ResetPassword.html";
+        });
+
+      // Resend OTP
+      document
+        .getElementById("resendOTP")
+        .addEventListener("click", function (e) {
+          e.preventDefault();
+
+          alert("A new OTP has been sent to your registered email.");
+        });
+
+      // OTP Countdown Timer
+      let time = 120;
+
+      const timer = document.querySelector("#timer span");
+
+      const countdown = setInterval(function () {
+        let minutes = Math.floor(time / 60);
+        let seconds = time % 60;
+
+        timer.innerHTML = minutes + ":" + (seconds < 10 ? "0" : "") + seconds;
+
+        time--;
+
+        if (time < 0) {
+          clearInterval(countdown);
+
+          timer.innerHTML = "Expired";
+
+          alert("OTP has expired. Please resend OTP.");
+        }
+      }, 1000);
+    </script>
+  </body>
+</html>

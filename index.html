@@ -1,0 +1,921 @@
+<!-- main ui -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bike rental website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css">
+</head>
+
+<body>
+    <header>
+
+    <a href="#home" class="logo">
+        <h1>Ridex</h1>
+    </a>
+
+    <div class="bx bx-menu" id="menu-icon"></div>
+
+    <nav>
+        <ul class="navbar">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#ride">How It Works</a></li>
+            <li><a href="#services">Available Bikes</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#footer">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="header-btn">
+
+        <a href="Admin/admin-login.html" class="admin-btn">
+            <i class='bx bx-user-circle'></i> Admin
+        </a>
+        <a href="Vender/vendorlogin.html" class="vendor-btn">
+            <i class='bx bx-store'></i> Vendor
+        </a>
+
+        <a href="User/Login.html" class="login-btn">
+            <i class='bx bx-log-in'></i> Login
+        </a>
+
+        <a href="User/Register.html" class="register-btn">
+            Register
+        </a>
+
+    </div>
+
+</header>
+<section class="home" id="home">
+
+    <div class="overlay"></div>
+
+    <div class="text">
+
+        <span class="welcome">WELCOME TO RIDEX</span>
+
+        <h1>
+            Rent Your Perfect <br>
+            <span>Bike & Scooter</span> Today
+        </h1>
+
+        <p>
+            Ridex provides affordable Bike & Scooter rentals for daily,
+            weekly, and monthly travel. Search available vehicles,
+            book online, make secure payments, and enjoy a safe riding
+            experience with verified vendors.
+        </p>
+
+        <div class="features">
+
+            <span><i class='bx bx-check-circle'></i> Verified Vendors</span>
+
+            <span><i class='bx bx-check-circle'></i> Instant Booking</span>
+
+            <span><i class='bx bx-check-circle'></i> Secure Payment</span>
+
+        </div>
+
+        <div class="home-btn">
+
+            <a href="#services" class="btn">
+                Explore Bikes
+            </a>
+
+            <a href="User/Register.html" class="btn btn2">
+                Book Now
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Search Form -->
+
+<div class="form-container">
+
+    <form id="searchForm">
+
+        <!-- Location -->
+
+        <div class="input-box">
+            <label>
+                <i class='bx bx-map'></i>
+                Pickup Location
+            </label>
+
+            <input
+                type="search"
+                name="location"
+                list="locationList"
+                placeholder="Enter your city"
+                required>
+
+            <datalist id="locationList">
+                <option value="Kharagpur">
+                <option value="Midnapore">
+                <option value="Kolkata">
+                <option value="Durgapur">
+                <option value="Howrah">
+            </datalist>
+        </div>
+
+        <!-- Bike Type -->
+
+        <div class="input-box">
+
+            <label>
+                <i class='bx bx-cycling'></i>
+                Bike Type
+            </label>
+
+            <select required>
+
+                <option value="">Choose Bike</option>
+
+                <option>Sports Bike</option>
+
+                <option>Cruiser Bike</option>
+
+                <option>Scooter</option>
+
+                <option>Electric Bike</option>
+
+            </select>
+
+        </div>
+
+        <!-- Pickup -->
+
+        <div class="input-box">
+
+            <label>
+                <i class='bx bx-calendar'></i>
+                Pickup Date
+            </label>
+
+            <input type="date" id="pickup" required>
+
+        </div>
+
+        <!-- Return -->
+
+        <div class="input-box">
+
+            <label>
+                <i class='bx bx-calendar-check'></i>
+                Return Date
+            </label>
+
+            <input type="date" id="return" required>
+
+        </div>
+
+        <!-- Button -->
+
+        <button type="submit" class="btn">
+
+            <i class='bx bx-search'></i>
+
+            Search Bike
+
+        </button>
+
+    </form>
+
+</div>
+
+<!-- =========================
+     How It Works Section
+========================= -->
+
+<section class="ride" id="ride">
+
+    <div class="heading">
+        <span>How It Works</span>
+        <h1>Rent Your Bike in 4 Simple Steps</h1>
+        <p>
+            Follow these easy steps to book your favourite bike or scooter
+            through the Ridex Rental System.
+        </p>
+    </div>
+
+    <div class="ride-container">
+
+        <!-- Step 1 -->
+        <div class="box">
+
+            <div class="step">01</div>
+
+            <i class='bx bx-user-plus'></i>
+
+            <h2>Create Account</h2>
+
+            <p>
+                Create your Ridex account and log in securely to access
+                bike availability, booking history, and online payment services.
+            </p>
+
+        </div>
+
+        <!-- Step 2 -->
+
+        <div class="box">
+
+            <div class="step">02</div>
+
+            <i class='bx bx-search-alt'></i>
+
+            <h2>Search Your Ride</h2>
+
+            <p>
+                Select your location, choose your preferred bike or scooter,
+                and check availability based on your rental dates.
+            </p>
+
+        </div>
+
+        <!-- Step 3 -->
+
+        <div class="box">
+
+            <div class="step">03</div>
+
+            <i class='bx bx-credit-card'></i>
+
+            <h2>Book & Pay</h2>
+
+            <p>
+               Please Confirm your booking, complete the secure online payment,
+               and receive your booking confirmation instantly.
+            </p>
+
+        </div>
+
+        <!-- Step 4 -->
+
+        <div class="box">
+
+            <div class="step">04</div>
+
+            <i class='bx bx-cycling'></i>
+
+            <h2>Ride & Enjoy</h2>
+
+            <p>
+                Pick up your bike from the selected vendor, enjoy a safe ride,
+                and return it on your scheduled date.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+    
+
+<section class="services" id="services">
+
+    <div class="heading">
+        <span>Available Vehicles</span>
+        <h1>Choose Your Perfect Ride</h1>
+    </div>
+
+    <div class="services-container">
+
+        
+        <div class="box">
+
+            <div class="box-img">
+                <img src="raider125raiderrightfrontthreequarter.png" alt="TVS Raider 125">
+            </div>
+
+            <div class="bike-info">
+                <h3>TVS Raider 125</h3>
+
+                <p><i class='bx bx-user'></i> Vendor : Raj Motors</p>
+
+                <p><i class='bx bx-gas-pump'></i> Petrol</p>
+
+                <p><i class='bx bx-cycling'></i> Manual</p>
+
+                <p class="available">
+                    <i class='bx bxs-check-circle'></i>
+                    Available
+                </p>
+
+                <h2>₹550 <span>/Day</span></h2>
+
+                <a href="User/Register.html" class="btn">
+                    Book Now
+                </a>
+
+            </div>
+
+        </div>
+
+        
+
+        <div class="box">
+
+            <div class="box-img">
+                <img src="mt15v2mtrightfrontthreequarter.png" alt="">
+            </div>
+
+            <div class="bike-info">
+
+                <h3>Yamaha MT-15 V2</h3>
+
+                <p><i class='bx bx-user'></i> Vendor : Speed Wheels</p>
+
+                <p><i class='bx bx-gas-pump'></i> Petrol</p>
+
+                <p><i class='bx bx-cycling'></i> Manual</p>
+
+                <p class="available">
+                    <i class='bx bxs-check-circle'></i>
+                    Available
+                </p>
+
+                <h2>₹700 <span>/Day</span></h2>
+
+                <a href="User/Register.html" class="btn">
+                    Book Now
+                </a>
+
+            </div>
+
+        </div>
+
+        
+
+        <div class="box">
+
+            <div class="box-img">
+                <img src="apachertr160apacherightfrontthreequarter.jpeg" alt="">
+            </div>
+
+            <div class="bike-info">
+
+                <h3>Apache RTR 160</h3>
+
+                <p><i class='bx bx-user'></i> Vendor : Ride Zone</p>
+
+                <p><i class='bx bx-gas-pump'></i> Petrol</p>
+
+                <p><i class='bx bx-cycling'></i> Manual</p>
+
+                <p class="available">
+                    <i class='bx bxs-check-circle'></i>
+                    Available
+                </p>
+
+                <h2>₹600 <span>/Day</span></h2>
+
+                <a href="User/Register.html" class="btn">
+                    Book Now
+                </a>
+
+            </div>
+
+        </div>
+
+       
+
+        <div class="box">
+
+            <div class="box-img">
+                <img src="apachertr310apachertrrightfrontthreequarter.png" alt="">
+            </div>
+
+            <div class="bike-info">
+
+                <h3>Apache RTR 310</h3>
+
+                <p><i class='bx bx-user'></i> Vendor : Bike Point</p>
+
+                <p><i class='bx bx-gas-pump'></i> Petrol</p>
+
+                <p><i class='bx bx-cycling'></i> Manual</p>
+
+                <p class="available">
+                    <i class='bx bxs-check-circle'></i>
+                    Available
+                </p>
+
+                <h2>₹850 <span>/Day</span></h2>
+
+                <a href="User/Register.html" class="btn">
+                    Book Now
+                </a>
+
+            </div>
+
+        </div>
+
+        
+
+        <div class="box">
+
+            <div class="box-img">
+                <img src="pulsarn160image.png" alt="">
+            </div>
+
+            <div class="bike-info">
+
+                <h3>Bajaj Pulsar N160</h3>
+
+                <p><i class='bx bx-user'></i> Vendor : City Bikes</p>
+
+                <p><i class='bx bx-gas-pump'></i> Petrol</p>
+
+                <p><i class='bx bx-cycling'></i> Manual</p>
+
+                <p class="available">
+                    <i class='bx bxs-check-circle'></i>
+                    Available
+                </p>
+
+                <h2>₹580 <span>/Day</span></h2>
+
+                <a href="User/Register.html" class="btn">
+                    Book Now
+                </a>
+
+            </div>
+
+        </div>
+
+        
+
+        <div class="box">
+
+            <div class="box-img">
+                <img src="r15v4image.png" alt="">
+            </div>
+
+            <div class="bike-info">
+
+                <h3>Yamaha R15 V4</h3>
+
+                <p><i class='bx bx-user'></i> Vendor : Ridex Motors</p>
+
+                <p><i class='bx bx-gas-pump'></i> Petrol</p>
+
+                <p><i class='bx bx-cycling'></i> Manual</p>
+
+                <p class="available">
+                    <i class='bx bxs-check-circle'></i>
+                    Available
+                </p>
+
+                <h2>₹900 <span>/Day</span></h2>
+
+                <a href="User/Register.html" class="btn">
+                    Book Now
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--==========================
+        ABOUT SECTION
+===========================-->
+
+<section class="about" id="about">
+
+    <div class="heading">
+        <span>About Ridex</span>
+        <h1>Your Trusted Bike & Scooter Rental Partner</h1>
+        <p>
+            Experience affordable, secure, and hassle-free bike rentals with
+            verified vendors across the city.
+        </p>
+    </div>
+
+    <div class="about-container">
+
+        <!-- Image -->
+
+        <div class="about-image">
+
+            <img src="hunter350hunterrightsideview.png" alt="Ridex Bike">
+
+        </div>
+
+        <!-- Content -->
+
+        <div class="about-text">
+
+            <span>Who We Are</span>
+
+            <h2>Ride Smart. Ride Safe. Ride with Ridex.</h2>
+
+            <p>
+
+                Ridex is an online Bike & Scooter Rental System that connects
+                customers with trusted vendors. Our platform allows users to
+                search available bikes, compare prices, book instantly,
+                and make secure online payments.
+
+            </p>
+
+            <p>
+
+                Whether you need a bike for daily commuting, weekend trips,
+                or monthly rentals, Ridex offers reliable vehicles at
+                affordable prices with excellent customer support.
+
+            </p>
+
+            <!-- Features -->
+
+            <div class="about-features">
+
+                <div>
+                    <i class='bx bx-check-circle'></i>
+                    Verified Vendors
+                </div>
+
+                <div>
+                    <i class='bx bx-check-circle'></i>
+                    Secure Online Booking
+                </div>
+
+                <div>
+                    <i class='bx bx-check-circle'></i>
+                    Instant Confirmation
+                </div>
+
+                <div>
+                    <i class='bx bx-check-circle'></i>
+                    Affordable Rental Plans
+                </div>
+
+                <div>
+                    <i class='bx bx-check-circle'></i>
+                    24×7 Customer Support
+                </div>
+
+                <div>
+                    <i class='bx bx-check-circle'></i>
+                    Premium Bikes & Scooters
+                </div>
+
+            </div>
+
+            <!-- Statistics -->
+
+            <div class="about-stats">
+
+                <div class="stat">
+
+                    <h3>150+</h3>
+
+                    <span>Bikes</span>
+
+                </div>
+
+                <div class="stat">
+
+                    <h3>50+</h3>
+
+                    <span>Vendors</span>
+
+                </div>
+
+                <div class="stat">
+
+                    <h3>2500+</h3>
+
+                    <span>Happy Riders</span>
+
+                </div>
+
+            </div>
+
+            <a href="#services" class="btn">
+
+                Explore Bikes
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--==========================
+        REVIEWS SECTION
+===========================-->
+
+<section class="reviews" id="reviews">
+
+    <div class="heading">
+        <span>Customer Testimonials</span>
+        <h1>What Our Happy Riders Say</h1>
+        <p>
+            Read genuine feedback from customers who have experienced
+            our bike and scooter rental services.
+        </p>
+    </div>
+
+    <div class="review-container">
+
+        <!-- Review 1 -->
+
+        <div class="box">
+
+            <div class="rev-img">
+                <img src="rev1.jpg" alt="Customer">
+            </div>
+
+            <h2>Sanjoy Das</h2>
+
+            <span class="customer-type">
+                Monthly Bike Rental
+            </span>
+
+            <div class="stars">
+                <i class='bx bxs-star'></i>
+                <i class='bx bxs-star'></i>
+                <i class='bx bxs-star'></i>
+                <i class='bx bxs-star'></i>
+                <i class='bx bxs-star-half'></i>
+            </div>
+
+            <p>
+                "The booking process was simple and quick. The bike was in
+                excellent condition, and the online payment system worked
+                perfectly. I highly recommend Ridex."
+            </p>
+
+        </div>
+
+        <!-- Review 2 -->
+
+        <div class="box">
+
+            <div class="rev-img">
+                <img src="rev2.jpg" alt="Customer">
+            </div>
+
+            <h2>Rahul Das</h2>
+
+            <span class="customer-type">
+                Weekly Scooter Rental
+            </span>
+
+            <div class="stars">
+                <i class='bx bxs-star'></i>
+                <i class='bx bxs-star'></i>
+                <i class='bx bxs-star'></i>
+                <i class='bx bxs-star'></i>
+                <i class='bx bxs-star'></i>
+            </div>
+
+            <p>
+                "Affordable rental plans, friendly vendors, and secure
+                online booking made my experience smooth and enjoyable.
+                I will definitely use Ridex again."
+            </p>
+
+        </div>
+
+        <!-- Review 3 -->
+
+        <div class="box">
+
+            <div class="rev-img">
+                <img src="rev3.jpg" alt="Customer">
+            </div>
+
+            <h2>Harsha Bardhan</h2>
+
+            <span class="customer-type">
+                Monthly Scooter Rental
+            </span>
+
+            <div class="stars">
+                <i class='bx bxs-star'></i>
+                <i class='bx bxs-star'></i>
+                <i class='bx bxs-star'></i>
+                <i class='bx bxs-star'></i>
+                <i class='bx bxs-star-half'></i>
+            </div>
+
+            <p>
+                "Excellent customer support and well-maintained vehicles.
+                The booking confirmation was instant, and the pickup process
+                was completely hassle-free."
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+<!-- FEEDBACK SECTION-->
+
+<section class="feedback">
+
+    <div class="feedback-overlay"></div>
+
+    <div class="feedback-content">
+
+        <span>Customer Feedback</span>
+
+        <h2>Share Your Riding Experience</h2>
+
+        <p>
+            We value every customer's opinion. Your feedback helps us
+            improve our bike rental services and provide an even better
+            experience for future riders.
+        </p>
+
+        <div class="feedback-btn">
+
+            <a href="User/Register.html" class="btn">
+                Write a Review
+            </a>
+
+            <a href="#services" class="btn btn2">
+                Book Another Ride
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+
+    <div class="heading">
+        <span>Frequently Asked Questions</span>
+        <h1>Need Help?</h1>
+    </div>
+
+    <div class="faq-container">
+
+        <div class="faq-box">
+            <h3>Can I rent a bike for one month?</h3>
+            <p>Yes. Ridex offers daily, weekly, and monthly rental plans.</p>
+        </div>
+
+        <div class="faq-box">
+            <h3>What documents are required?</h3>
+            <p>A valid Driving License and a Government-issued ID proof are required.</p>
+        </div>
+
+        <div class="faq-box">
+            <h3>How can I make the payment?</h3>
+            <p>You can pay securely using online payment methods during the booking process.</p>
+        </div>
+
+        <div class="faq-box">
+            <h3>Can I cancel my booking?</h3>
+            <p>Yes. Bookings can be cancelled according to our cancellation policy.</p>
+        </div>
+
+    </div>
+ </section>  
+
+<!--==========================
+            FOOTER
+===========================-->
+
+<footer class="footer" id="footer">
+
+    <div class="footer-container">
+
+        <!-- Company -->
+
+        <div class="footer-box">
+
+            <h2>Ridex</h2>
+
+            <p>
+                Ridex is a trusted Bike & Scooter Rental System offering
+                secure booking, verified vendors, affordable pricing,
+                and premium vehicles for every journey.
+            </p>
+
+            <div class="social">
+
+                <a href="#"><i class='bx bxl-facebook'></i></a>
+
+                <a href="#"><i class='bx bxl-instagram'></i></a>
+
+                <a href="#"><i class='bx bxl-twitter'></i></a>
+
+                <a href="#"><i class='bx bxl-linkedin'></i></a>
+
+            </div>
+
+        </div>
+
+        <!-- Quick Links -->
+
+        <div class="footer-box">
+
+            <h3>Quick Links</h3>
+
+            <a href="#home">Home</a>
+
+            <a href="#ride">How It Works</a>
+
+            <a href="#services">Available Bikes</a>
+
+            <a href="#about">About Us</a>
+
+            <a href="#reviews">Customer Reviews</a>
+
+        </div>
+
+        <!-- Services -->
+
+        <div class="footer-box">
+
+            <h3>Services</h3>
+
+            <a href="#">Bike Rental</a>
+
+            <a href="#">Scooter Rental</a>
+
+            <a href="#">Monthly Rental</a>
+
+            <a href="#">Online Booking</a>
+
+            <a href="#">Secure Payment</a>
+
+        </div>
+
+        <!-- Contact -->
+
+        <div class="footer-box">
+
+            <h3>Contact Us</h3>
+
+            <p><i class='bx bx-map'></i> Kharagpur, West Bengal</p>
+
+            <p><i class='bx bx-phone'></i> +91 9876543210</p>
+
+            <p><i class='bx bx-envelope'></i> support@ridex.com</p>
+
+            <p><i class='bx bx-time'></i> Mon - Sun : 8:00 AM - 10:00 PM</p>
+
+        </div>
+
+    </div>
+
+    
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2025 <strong>Ridex Bike & Scooter Rental System</strong>.
+            All Rights Reserved.
+        </p>
+
+        <div class="footer-links">
+
+            <a href="#">Privacy Policy</a>
+
+            <a href="#">Terms & Conditions</a>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<script src="main.js"></script>
+
+</body>
+</html>
+
+</body>   
+
+    

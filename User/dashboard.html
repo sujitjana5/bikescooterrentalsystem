@@ -1,0 +1,584 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>User Dashboard | RideX</title>
+
+    <!-- Boxicons -->
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <!-- Dashboard CSS -->
+    <link rel="stylesheet" href="CSS/dashboard.css" />
+  </head>
+
+  <body>
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="logo-icon">
+          <i class="bx bx-cycling"></i>
+        </div>
+
+        <div class="logo-text">
+          <h2>RideX</h2>
+          <p>User Panel</p>
+        </div>
+      </div>
+
+      <!-- Sidebar Menu -->
+
+      <nav class="sidebar-menu">
+        <a href="dashboard.html" class="active">
+          <i class="bx bx-home"></i>
+          <span>Dashboard</span>
+        </a>
+
+        <a href="../Check-Availability/bike-availability.html">
+          <i class="bx bx-search-alt"></i>
+          <span>Check Availability</span>
+        </a>
+
+        <a href="../Book-Pay/booking.html">
+          <i class="bx bx-calendar-check"></i>
+          <span>My Bookings</span>
+        </a>
+
+        <a href="../Profile/profile.html">
+          <i class="bx bx-user"></i>
+          <span>My Profile</span>
+        </a>
+
+        <a href="../Logout.html" class="logout-menu">
+          <i class="bx bx-log-out"></i>
+          <span>Logout</span>
+        </a>
+      </nav>
+
+      <!-- User Profile -->
+
+      <div class="sidebar-user">
+        <img
+          id="sidebarUserImage"
+          src="https://i.pravatar.cc/100?img=32"
+          alt="User"
+        />
+
+        <div class="sidebar-user-info">
+          <h4 id="sidebarUserName">Rahul Das</h4>
+
+          <p id="sidebarUserId">User ID : U001</p>
+
+          <small>
+            <i class="fa-solid fa-circle"></i>
+            Active
+          </small>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main class="main-content">
+      <!-- ================= TOP HEADER ================= -->
+
+      <header class="top-header">
+        <div class="mobile-menu" id="menuBtn">
+          <i class="bx bx-menu"></i>
+        </div>
+
+        <div class="search-box">
+          <i class="bx bx-search"></i>
+
+          <input
+            type="text"
+            id="dashboardSearch"
+            placeholder="Search bikes, bookings..."
+          />
+        </div>
+
+        <div class="header-right">
+          <div class="date">
+            <i class="fa-solid fa-calendar-days"></i>
+
+            <span id="currentDate"></span>
+          </div>
+
+          <button class="notification-btn" id="notificationBtn">
+            <i class="bx bx-bell"></i>
+
+            <span class="notification-dot"></span>
+          </button>
+
+          <div class="profile-menu" id="profileMenu">
+            <img
+              id="headerUserImage"
+              src="https://i.pravatar.cc/100?img=32"
+              alt="User"
+            />
+
+            <div>
+              <strong id="headerUserName"> Rahul Das </strong>
+
+              <small>User</small>
+            </div>
+
+            <i class="bx bx-chevron-down"></i>
+          </div>
+        </div>
+      </header>
+
+      <!-- ================= DASHBOARD CONTENT ================= -->
+
+      <section class="dashboard-content">
+        <!-- Welcome Banner -->
+
+        <div class="welcome-banner">
+          <div class="welcome-text">
+            <p class="welcome-small">Welcome to RideX</p>
+
+            <h1>
+              Good Evening,
+              <span id="welcomeUserName"> Rahul </span> 👋
+            </h1>
+
+            <p>Find your perfect bike and enjoy your ride.</p>
+          </div>
+
+          <div class="welcome-icon">
+            <i class="bx bx-cycling"></i>
+          </div>
+        </div>
+
+        <!-- ================= SUMMARY CARDS ================= -->
+
+        <div class="summary-cards">
+          <!-- Available Bikes -->
+
+          <div class="summary-card">
+            <div class="summary-icon blue">
+              <i class="bx bx-cycling"></i>
+            </div>
+
+            <div class="summary-info">
+              <span>Available Bikes</span>
+
+              <h2 id="availableBikes">12</h2>
+
+              <small> Ready for booking </small>
+            </div>
+          </div>
+
+          <!-- My Bookings -->
+
+          <div class="summary-card">
+            <div class="summary-icon green">
+              <i class="bx bx-calendar-check"></i>
+            </div>
+
+            <div class="summary-info">
+              <span>My Bookings</span>
+
+              <h2 id="myBookings">3</h2>
+
+              <small> Total bookings </small>
+            </div>
+          </div>
+
+          <!-- Active Booking -->
+
+          <div class="summary-card">
+            <div class="summary-icon orange">
+              <i class="bx bx-time-five"></i>
+            </div>
+
+            <div class="summary-info">
+              <span>Active Booking</span>
+
+              <h2 id="activeBooking">1</h2>
+
+              <small> Currently active </small>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= AVAILABILITY SEARCH ================= -->
+
+        <div class="section-card availability-card">
+          <div class="section-header">
+            <div>
+              <h2>
+                <i class="bx bx-search-alt"></i>
+                Check Bike Availability
+              </h2>
+
+              <p>Select your rental details to find available bikes.</p>
+            </div>
+          </div>
+
+          <div class="availability-form">
+            <!-- Pickup Location -->
+
+            <div class="form-group">
+              <label>
+                <i class="bx bx-map"></i>
+                Pickup Location
+              </label>
+
+              <select id="pickupLocation">
+                <option value="">Select Location</option>
+
+                <option value="Mumbai">Mumbai</option>
+
+                <option value="Pune">Pune</option>
+
+                <option value="Kolkata">Kolkata</option>
+
+                <option value="Bangalore">Bangalore</option>
+              </select>
+            </div>
+
+            <!-- Bike Type -->
+
+            <div class="form-group">
+              <label>
+                <i class="bx bx-cycling"></i>
+                Bike Type
+              </label>
+
+              <select id="bikeType">
+                <option value="">All Bike Types</option>
+
+                <option value="Bike">Bike</option>
+
+                <option value="Scooter">Scooter</option>
+              </select>
+            </div>
+
+            <!-- Pickup Date -->
+
+            <div class="form-group">
+              <label>
+                <i class="bx bx-calendar"></i>
+                Pickup Date
+              </label>
+
+              <input type="date" id="pickupDate" />
+            </div>
+
+            <!-- Return Date -->
+
+            <div class="form-group">
+              <label>
+                <i class="bx bx-calendar"></i>
+                Return Date
+              </label>
+
+              <input type="date" id="returnDate" />
+            </div>
+
+            <!-- Search Button -->
+
+            <button
+              type="button"
+              class="availability-btn"
+              id="checkAvailabilityBtn"
+            >
+              <i class="bx bx-search"></i>
+              Check Availability
+            </button>
+          </div>
+        </div>
+
+        <!-- ================= AVAILABLE BIKES ================= -->
+
+        <div class="section-card">
+          <div class="section-header">
+            <div>
+              <h2>Available Bikes</h2>
+
+              <p>Choose a bike for your next ride.</p>
+            </div>
+
+            <a
+              href="../Check-Availability/bike-availability.html"
+              class="view-all-btn"
+            >
+              View All Bikes
+              <i class="bx bx-right-arrow-alt"></i>
+            </a>
+          </div>
+
+          <div class="bike-grid">
+            <!-- Bike 1 -->
+
+            <div class="bike-card">
+              <div class="bike-image">
+                <img
+                  src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=800&q=80"
+                  alt="Yamaha R15"
+                />
+
+                <span class="available-badge"> Available </span>
+              </div>
+
+              <div class="bike-details">
+                <h3>Yamaha R15</h3>
+
+                <p class="bike-brand">
+                  <i class="bx bx-cycling"></i>
+                  Yamaha
+                </p>
+
+                <div class="bike-info">
+                  <span>
+                    <i class="bx bx-calendar"></i>
+                    2024
+                  </span>
+
+                  <span>
+                    <i class="bx bx-map"></i>
+                    Mumbai
+                  </span>
+                </div>
+
+                <div class="bike-bottom">
+                  <div class="price">
+                    <strong>₹600</strong>
+                    <span>/ day</span>
+                  </div>
+
+                  <a href="../Book-Pay/booking.html?bike=B001" class="book-btn">
+                    Book Now
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Bike 2 -->
+
+            <div class="bike-card">
+              <div class="bike-image">
+                <img
+                  src="https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=800&q=80"
+                  alt="Duke 390"
+                />
+
+                <span class="available-badge"> Available </span>
+              </div>
+
+              <div class="bike-details">
+                <h3>Duke 390</h3>
+
+                <p class="bike-brand">
+                  <i class="bx bx-cycling"></i>
+                  KTM
+                </p>
+
+                <div class="bike-info">
+                  <span>
+                    <i class="bx bx-calendar"></i>
+                    2023
+                  </span>
+
+                  <span>
+                    <i class="bx bx-map"></i>
+                    Mumbai
+                  </span>
+                </div>
+
+                <div class="bike-bottom">
+                  <div class="price">
+                    <strong>₹900</strong>
+                    <span>/ day</span>
+                  </div>
+
+                  <a href="../Book-Pay/booking.html?bike=B002" class="book-btn">
+                    Book Now
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Bike 3 -->
+
+            <div class="bike-card">
+              <div class="bike-image">
+                <img
+                  src="https://images.unsplash.com/photo-1609630875171-b1321377ee65?auto=format&fit=crop&w=800&q=80"
+                  alt="Apache RTR 310"
+                />
+
+                <span class="available-badge"> Available </span>
+              </div>
+
+              <div class="bike-details">
+                <h3>Apache RTR 310</h3>
+
+                <p class="bike-brand">
+                  <i class="bx bx-cycling"></i>
+                  TVS
+                </p>
+
+                <div class="bike-info">
+                  <span>
+                    <i class="bx bx-calendar"></i>
+                    2024
+                  </span>
+
+                  <span>
+                    <i class="bx bx-map"></i>
+                    Mumbai
+                  </span>
+                </div>
+
+                <div class="bike-bottom">
+                  <div class="price">
+                    <strong>₹550</strong>
+                    <span>/ day</span>
+                  </div>
+
+                  <a href="../Book-Pay/booking.html?bike=B003" class="book-btn">
+                    Book Now
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= RECENT BOOKINGS ================= -->
+
+        <div class="section-card">
+          <div class="section-header">
+            <div>
+              <h2>Recent Bookings</h2>
+
+              <p>Your latest bike rental bookings.</p>
+            </div>
+
+            <a href="../Book-Pay/booking.html" class="view-all-btn">
+              View Bookings
+              <i class="bx bx-right-arrow-alt"></i>
+            </a>
+          </div>
+
+          <div class="table-container">
+            <table>
+              <thead>
+                <tr>
+                  <th>Booking ID</th>
+                  <th>Bike</th>
+                  <th>Pickup Date</th>
+                  <th>Return Date</th>
+                  <th>Amount</th>
+                  <th>Status</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+
+              <tbody id="bookingTableBody">
+                <tr>
+                  <td>BK001</td>
+
+                  <td>
+                    <strong>Yamaha R15</strong>
+                  </td>
+
+                  <td>15 Oct 2026</td>
+
+                  <td>17 Oct 2026</td>
+
+                  <td>₹1,200</td>
+
+                  <td>
+                    <span class="status active"> Active </span>
+                  </td>
+
+                  <td>
+                    <a
+                      href="../Book-Pay/booking.html?id=BK001"
+                      class="view-btn"
+                    >
+                      View
+                    </a>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>BK002</td>
+
+                  <td>
+                    <strong>Duke 390</strong>
+                  </td>
+
+                  <td>20 Sep 2026</td>
+
+                  <td>22 Sep 2026</td>
+
+                  <td>₹1,800</td>
+
+                  <td>
+                    <span class="status completed"> Completed </span>
+                  </td>
+
+                  <td>
+                    <a
+                      href="../Book-Pay/booking.html?id=BK002"
+                      class="view-btn"
+                    >
+                      View
+                    </a>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>BK003</td>
+
+                  <td>
+                    <strong>Apache RTR 310</strong>
+                  </td>
+
+                  <td>10 Sep 2026</td>
+
+                  <td>12 Sep 2026</td>
+
+                  <td>₹1,650</td>
+
+                  <td>
+                    <span class="status pending"> Pending </span>
+                  </td>
+
+                  <td>
+                    <a
+                      href="../Book-Pay/booking.html?id=BK003"
+                      class="view-btn"
+                    >
+                      View
+                    </a>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      
+
+    <!-- Dashboard JavaScript -->
+
+    <script src="Javascript/dashboard.js"></script>
+  </body>
+</html>

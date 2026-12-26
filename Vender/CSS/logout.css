@@ -1,0 +1,183 @@
+/* ================================
+   RESET
+================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f7fb;
+  min-height: 100vh;
+}
+
+/* ================================
+   MAIN CONTAINER
+================================ */
+
+.logout-container {
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+}
+
+/* ================================
+   LOGOUT CARD
+================================ */
+
+.logout-card {
+  width: 100%;
+  max-width: 480px;
+
+  background: #ffffff;
+
+  padding: 45px 35px;
+
+  border-radius: 18px;
+
+  text-align: center;
+
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.1);
+}
+
+/* ================================
+   LOGOUT ICON
+================================ */
+
+.logout-icon {
+  width: 80px;
+  height: 80px;
+
+  margin: 0 auto 22px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: #eaf2ff;
+
+  color: #1769e0;
+
+  border-radius: 50%;
+
+  font-size: 32px;
+}
+
+/* ================================
+   HEADING
+================================ */
+
+.logout-card h1 {
+  color: #172b4d;
+
+  font-size: 28px;
+
+  margin-bottom: 12px;
+}
+
+/* ================================
+   TEXT
+================================ */
+
+.logout-card p {
+  color: #6b7280;
+
+  font-size: 15px;
+
+  line-height: 1.6;
+
+  margin-bottom: 30px;
+}
+
+/* ================================
+   BUTTONS
+================================ */
+
+.logout-buttons {
+  display: flex;
+
+  justify-content: center;
+
+  gap: 12px;
+
+  flex-wrap: wrap;
+}
+
+.logout-buttons a {
+  text-decoration: none;
+
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 8px;
+
+  padding: 12px 20px;
+
+  border-radius: 8px;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  transition: 0.3s;
+}
+
+/* Login Again */
+
+.login-btn {
+  background: #1769e0;
+
+  color: #ffffff;
+}
+
+.login-btn:hover {
+  background: #0d56bf;
+
+  transform: translateY(-2px);
+}
+
+/* Home */
+
+.home-btn {
+  background: #eef2f7;
+
+  color: #172b4d;
+}
+
+.home-btn:hover {
+  background: #dfe6ee;
+
+  transform: translateY(-2px);
+}
+
+/* ================================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 500px) {
+  .logout-card {
+    padding: 35px 22px;
+  }
+
+  .logout-card h1 {
+    font-size: 24px;
+  }
+
+  .logout-buttons {
+    flex-direction: column;
+  }
+
+  .logout-buttons a {
+    width: 100%;
+  }
+}

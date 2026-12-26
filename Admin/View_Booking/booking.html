@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>View Booking</title>
+
+    <link rel="stylesheet" href="Css/booking.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <div class="booking-wrapper">
+      <div class="booking-header">
+        <div class="title">
+          <i class="fa-solid fa-calendar-check"></i>
+
+          <h2>View Bookings</h2>
+        </div>
+
+        <div class="search-box">
+          <input
+            type="text"
+            id="searchBooking"
+            placeholder="Search Booking..."
+          />
+
+          <button id="searchBtn">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="table-container">
+        <table id="bookingTable">
+          <thead>
+            <tr>
+              <th>Booking ID</th>
+              <th>Customer Name</th>
+              <th>Bike Name</th>
+              <th>Vendor</th>
+              <th>Booking Date</th>
+              <th>Return Date</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>BK001</td>
+
+              <td>Rahul Das</td>
+
+              <td>Yamaha R15</td>
+
+              <td>Rahul Motors</td>
+
+              <td>10-08-2026</td>
+
+              <td>12-08-2026</td>
+
+              <td>
+                <span class="confirmed"> Confirmed </span>
+              </td>
+
+              <td>
+                <a href="booking-details.html" class="view-btn">
+                  View Details
+                </a>
+              </td>
+            </tr>
+
+            <tr>
+              <td>BK002</td>
+
+              <td>Amit Roy</td>
+
+              <td>Duke 390</td>
+
+              <td>Speed Bike Rental</td>
+
+              <td>11-08-2026</td>
+
+              <td>13-08-2026</td>
+
+              <td>
+                <span class="pending"> Pending </span>
+              </td>
+
+              <td>
+                <a href="booking-details.html" class="view-btn">
+                  View Details
+                </a>
+              </td>
+            </tr>
+
+            <tr>
+              <td>BK003</td>
+
+              <td>Sneha Paul</td>
+
+              <td>Apache RTR 310</td>
+
+              <td>Ride Zone</td>
+
+              <td>14-08-2026</td>
+
+              <td>16-08-2026</td>
+
+              <td>
+                <span class="completed"> Completed </span>
+              </td>
+
+              <td>
+                <a href="booking-details.html" class="view-btn">
+                  View Details
+                </a>
+              </td>
+            </tr>
+
+            <tr>
+              <td>BK004</td>
+
+              <td>Priya Sharma</td>
+
+              <td>Honda Activa 6G</td>
+
+              <td>City Riders</td>
+
+              <td>15-08-2026</td>
+
+              <td>17-08-2026</td>
+
+              <td>
+                <span class="confirmed"> Confirmed </span>
+              </td>
+
+              <td>
+                <a href="booking-details.html" class="view-btn">
+                  View Details
+                </a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="buttons">
+        <button class="back-btn">
+          <i class="fa-solid fa-arrow-left"></i>
+
+          Back Dashboard
+        </button>
+      </div>
+    </div>
+
+    <script src="JavaScript/booking.js"></script>
+  </body>
+</html>

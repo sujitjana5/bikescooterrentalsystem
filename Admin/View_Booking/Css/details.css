@@ -1,0 +1,202 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #edf6ff, #f8fbff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 30px;
+}
+
+/*=========================
+Card
+=========================*/
+
+.details-card {
+  width: 100%;
+  max-width: 950px;
+
+  background: #fff;
+
+  border-radius: 20px;
+
+  overflow: hidden;
+
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+/*=========================
+Header
+=========================*/
+
+.card-header {
+  background: linear-gradient(135deg, #0072ff, #00c6ff);
+
+  color: #fff;
+
+  padding: 25px;
+
+  text-align: center;
+}
+
+.card-header i {
+  font-size: 40px;
+
+  margin-bottom: 10px;
+}
+
+.card-header h2 {
+  font-size: 30px;
+
+  font-weight: 600;
+}
+
+/*=========================
+Customer Profile
+=========================*/
+
+.customer-section {
+  text-align: center;
+
+  padding: 25px;
+}
+
+.customer-img {
+  width: 130px;
+  height: 130px;
+
+  border-radius: 50%;
+
+  border: 5px solid #00c6ff;
+
+  object-fit: cover;
+
+  margin-bottom: 15px;
+}
+
+.customer-section h3 {
+  font-size: 26px;
+
+  color: #333;
+
+  margin-bottom: 5px;
+}
+
+.customer-section p {
+  color: #666;
+
+  font-size: 15px;
+}
+
+/*=========================
+Details Grid
+=========================*/
+
+.details-grid {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 20px;
+
+  padding: 30px;
+}
+
+.detail-box {
+  display: flex;
+
+  flex-direction: column;
+}
+
+.detail-box label {
+  margin-bottom: 8px;
+
+  font-weight: 600;
+
+  color: #0072ff;
+}
+
+.detail-box input {
+  padding: 12px;
+
+  border: 1px solid #ddd;
+
+  border-radius: 8px;
+
+  background: #f9fbff;
+
+  font-size: 15px;
+}
+
+.detail-box input:focus {
+  outline: none;
+}
+
+/*=========================
+Buttons
+=========================*/
+
+.buttons {
+  text-align: center;
+
+  padding: 25px;
+}
+
+.back-btn {
+  border: none;
+
+  background: linear-gradient(135deg, #ff512f, #dd2476);
+
+  color: #fff;
+
+  padding: 13px 30px;
+
+  border-radius: 30px;
+
+  font-size: 15px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  transform: translateY(-3px);
+
+  box-shadow: 0 10px 20px rgba(221, 36, 118, 0.35);
+}
+
+/*=========================
+Responsive
+=========================*/
+
+@media (max-width: 768px) {
+  .details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .customer-img {
+    width: 100px;
+    height: 100px;
+  }
+
+  .card-header h2 {
+    font-size: 24px;
+  }
+
+  body {
+    padding: 15px;
+  }
+
+  .back-btn {
+    width: 100%;
+  }
+}

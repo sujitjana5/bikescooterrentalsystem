@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Update Vendor</title>
+
+    <link rel="stylesheet" href="CSS/update.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="card">
+        <div class="card-header">
+          <i class="fa-solid fa-pen-to-square"></i>
+
+          <h2>Update Vendor</h2>
+        </div>
+
+        <form id="updateVendorForm">
+          <div class="form-grid">
+            <!-- Left -->
+
+            <div class="left-section">
+              <div class="profile">
+                <img src="https://i.pravatar.cc/180?img=12" id="previewImage" />
+
+                <input type="file" id="vendorImage" accept="image/*" />
+              </div>
+
+              <div class="input-group">
+                <label>Vendor ID</label>
+
+                <input type="text" value="V001" readonly />
+              </div>
+
+              <div class="input-group">
+                <label>Vendor Name</label>
+
+                <input type="text" value="Rahul Motors" required />
+              </div>
+
+              <div class="input-group">
+                <label>Owner Name</label>
+
+                <input type="text" value="Rahul Das" required />
+              </div>
+
+              <div class="input-group">
+                <label>Email</label>
+
+                <input type="email" value="rahul@gmail.com" required />
+              </div>
+            </div>
+
+            <!-- Right -->
+
+            <div class="right-section">
+              <div class="input-group">
+                <label>Phone Number</label>
+
+                <input type="tel" value="9876543210" required />
+              </div>
+
+              <div class="input-group">
+                <label>City</label>
+
+                <input type="text" value="Kolkata" required />
+              </div>
+
+              <div class="input-group">
+                <label>Address</label>
+
+                <textarea rows="3" required>Salt Lake, Kolkata</textarea>
+              </div>
+
+              <div class="input-group">
+                <label>Username</label>
+
+                <input type="text" value="rahulmotors" required />
+              </div>
+
+              <div class="input-group">
+                <label>Status</label>
+
+                <select>
+                  <option selected>Active</option>
+
+                  <option>Inactive</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="buttons">
+            <button type="submit" class="update-btn">
+              <i class="fa-solid fa-pen"></i>
+
+              Update Vendor
+            </button>
+
+            <button type="reset" class="reset-btn">
+              <i class="fa-solid fa-rotate"></i>
+
+              Reset
+            </button>
+
+            <button
+              type="button"
+              class="back-btn"
+              onclick="window.location.href = 'manage-vendor.html'"
+            >
+              <i class="fa-solid fa-arrow-left"></i>
+
+              Back
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <script src="Javascript/update.js"></script>
+  </body>
+</html>

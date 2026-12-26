@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+      }
+
+      body {
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+          url("alexey-malakhov-LZVkAbIw74Q-unsplash.jpg") center/cover no-repeat;
+        min-height: 100vh;
+      }
+
+      /* Overlay */
+
+      .modal-overlay {
+        width: 100%;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+      }
+
+      /* Login Card */
+
+      .login-card {
+        width: 420px;
+        background: #fff;
+        border-radius: 18px;
+        padding: 35px;
+        position: relative;
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+      }
+
+      /* Close Button */
+
+      .close-btn {
+        position: absolute;
+        top: 15px;
+        right: 20px;
+        border: none;
+        background: none;
+        font-size: 32px;
+        cursor: pointer;
+        color: #666;
+      }
+
+      .close-btn:hover {
+        color: #ffb534;
+      }
+
+      /* Heading */
+
+      .login-card h2 {
+        text-align: center;
+        font-size: 32px;
+        color: #222;
+        margin-bottom: 10px;
+      }
+
+      /* Register Link */
+
+      .signup-link {
+        text-align: center;
+        margin-bottom: 25px;
+        color: #555;
+      }
+
+      .signup-link a {
+        color: #474fa0;
+        font-weight: 600;
+        text-decoration: none;
+      }
+
+      .signup-link a:hover {
+        color: #ffb534;
+      }
+
+      /* Google Button */
+
+      .google-btn {
+        width: 100%;
+        height: 50px;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        background: #fff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        cursor: pointer;
+        font-size: 15px;
+        font-weight: 500;
+        transition: 0.3s;
+      }
+
+      .google-btn:hover {
+        background: #f5f5f5;
+      }
+
+      .google-btn i {
+        font-size: 22px;
+        color: #ea4335;
+      }
+
+      /* Input */
+
+      .input-group {
+        margin-bottom: 18px;
+      }
+
+      .input-group label {
+        display: block;
+        margin-bottom: 8px;
+        color: #333;
+        font-weight: 500;
+      }
+
+      .input-group input {
+        width: 100%;
+        height: 48px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        padding: 0 15px;
+        font-size: 15px;
+        outline: none;
+        transition: 0.3s;
+      }
+
+      .input-group input:focus {
+        border-color: #ffb534;
+        box-shadow: 0 0 8px rgba(255, 181, 52, 0.3);
+      }
+
+      /* Password */
+
+      .password-wrapper {
+        position: relative;
+      }
+
+      .password-wrapper input {
+        padding-right: 50px;
+      }
+
+      .eye-icon {
+        position: absolute;
+        top: 50%;
+        right: 15px;
+        transform: translateY(-50%);
+        font-size: 22px;
+        color: #666;
+        cursor: pointer;
+      }
+
+      .eye-icon:hover {
+        color: #ffb534;
+      }
+
+      /* Remember Me */
+      .remember {
+        margin-bottom: 15px;
+      }
+
+      .remember label {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        color: #555;
+        font-size: 14px;
+      }
+
+      .remember input {
+        width: 16px;
+        height: 16px;
+      }
+      /* Forgot */
+
+      .forgot-link {
+        display: block;
+        text-align: right;
+        margin-bottom: 20px;
+        color: #474fa0;
+        font-size: 14px;
+        text-decoration: none;
+      }
+
+      .forgot-link:hover {
+        color: #ffb534;
+      }
+
+      /* Login Button */
+
+      .submit-btn {
+        width: 100%;
+        height: 50px;
+        background: #ffb534;
+        color: #fff;
+        border: none;
+        border-radius: 8px;
+        font-size: 17px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      .submit-btn:hover {
+        background: #e79c00;
+      }
+
+      /* Divider */
+
+      .divider {
+        text-align: center;
+        color: #999;
+        margin: 20px 0;
+        position: relative;
+      }
+
+      .divider::before {
+        content: "";
+        position: absolute;
+        width: 40%;
+        height: 1px;
+        background: #ddd;
+        left: 0;
+        top: 50%;
+      }
+
+      .divider::after {
+        content: "";
+        position: absolute;
+        width: 40%;
+        height: 1px;
+        background: #ddd;
+        right: 0;
+        top: 50%;
+      }
+
+      /* Social Icons */
+
+      .social-icons {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        margin: 20px 0;
+      }
+
+      .icon {
+        width: 45px;
+        height: 45px;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #fff;
+        text-decoration: none;
+        font-size: 20px;
+        transition: 0.3s;
+      }
+
+      .facebook {
+        background: #1877f2;
+      }
+
+      .linkedin {
+        background: #0a66c2;
+      }
+
+      .github {
+        background: #24292f;
+      }
+
+      .twitter {
+        background: #1da1f2;
+      }
+
+      .icon:hover {
+        transform: translateY(-5px);
+      }
+
+      /* Responsive */
+
+      @media (max-width: 500px) {
+        .login-card {
+          width: 100%;
+          padding: 25px;
+        }
+
+        .login-card h2 {
+          font-size: 28px;
+        }
+
+        .social-icons {
+          flex-wrap: wrap;
+        }
+      }
+
+      /* Hide Microsoft Edge default password eye */
+      input::-ms-reveal,
+      input::-ms-clear {
+        display: none;
+      }
+
+      /* Hide Edge/Chrome built-in password button */
+      input[type="password"]::-webkit-textfield-decoration-container {
+        display: none;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="modal-overlay">
+      <div class="login-card">
+        <button class="close-btn" id="closeBtn">&times;</button>
+
+        <h2>Log in</h2>
+        <p class="signup-link">
+          New user? <a href="Registerpage.html">Register Now</a>
+        </p>
+
+        <!-- Social Login Section -->
+        <button class="google-btn">
+          <i class="bx bxl-google"></i>
+          Continue with Google
+        </button>
+
+        <!-- Form Section -->
+        <form>
+          <div class="input-group">
+            <label>Username or Email</label>
+            <input
+              type="text"
+              name="username"
+              placeholder="Username or Email"
+              required
+            />
+          </div>
+          <div class="input-group">
+            <label>Password</label>
+            <div class="password-wrapper">
+              <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Enter password"
+                required
+              />
+
+              <i class="bx bx-hide eye-icon" id="togglePassword"></i>
+            </div>
+          </div>
+
+          <div class="remember">
+            <label>
+              <input type="checkbox" />
+              Remember Me
+            </label>
+          </div>
+          <a href="ForgotPassword.html" class="forgot-link">Forgot password</a>
+
+          <button type="submit" class="submit-btn">Sign In</button>
+        </form>
+
+        <div class="divider">or</div>
+
+        <div class="social-icons">
+          <a href="#" class="icon facebook">
+            <i class="bx bxl-facebook"></i>
+          </a>
+
+          <a href="#" class="icon linkedin">
+            <i class="bx bxl-linkedin"></i>
+          </a>
+
+          <a href="#" class="icon github">
+            <i class="bx bxl-github"></i>
+          </a>
+
+          <a href="#" class="icon twitter">
+            <i class="bx bxl-twitter"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // Close Button
+      document.getElementById("closeBtn").onclick = function () {
+        window.location.href = "index.html";
+      };
+      // Password Show / Hide
+      const password = document.getElementById("password");
+      const toggle = document.getElementById("togglePassword");
+
+      toggle.onclick = function () {
+        if (password.type === "password") {
+          password.type = "text";
+          toggle.classList.remove("bx-hide");
+          toggle.classList.add("bx-show");
+        } else {
+          password.type = "password";
+          toggle.classList.remove("bx-show");
+          toggle.classList.add("bx-hide");
+        }
+      };
+    </script>
+  </body>
+</html>

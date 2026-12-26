@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Ridex Admin Login</title>
+
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+      }
+
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+          url("../alexey-malakhov-LZVkAbIw74Q-unsplash.jpg");
+
+        background-size: cover;
+        background-position: center;
+      }
+
+      /* Login Card */
+
+      .login-card {
+        width: 420px;
+
+        background: #fff;
+
+        border-radius: 18px;
+
+        padding: 35px;
+
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+
+        position: relative;
+
+        animation: popup 0.5s ease;
+      }
+
+      @keyframes popup {
+        from {
+          opacity: 0;
+          transform: translateY(40px);
+        }
+
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      /* Close */
+
+      .close-btn {
+        position: absolute;
+
+        top: 15px;
+        right: 20px;
+
+        font-size: 30px;
+
+        cursor: pointer;
+
+        color: #666;
+      }
+
+      .close-btn:hover {
+        color: #ffb534;
+      }
+
+      /* Logo */
+
+      .logo {
+        text-align: center;
+
+        font-size: 42px;
+
+        font-weight: 700;
+
+        color: #ffb534;
+
+        margin-bottom: 8px;
+      }
+
+      /* Heading */
+
+      .login-card h2 {
+        text-align: center;
+
+        font-size: 30px;
+
+        margin-bottom: 8px;
+
+        color: #222;
+      }
+
+      .subtitle {
+        text-align: center;
+
+        color: #666;
+
+        margin-bottom: 30px;
+      }
+
+      /* Input */
+
+      .input-group {
+        margin-bottom: 20px;
+
+        position: relative;
+      }
+
+      .input-group label {
+        display: block;
+
+        margin-bottom: 8px;
+
+        font-weight: 500;
+      }
+
+      .input-group input {
+        width: 100%;
+
+        height: 50px;
+
+        border: 1px solid #ccc;
+
+        border-radius: 8px;
+
+        padding: 0 45px 0 15px;
+
+        font-size: 15px;
+
+        outline: none;
+
+        transition: 0.3s;
+      }
+
+      .input-group input:focus {
+        border-color: #ffb534;
+
+        box-shadow: 0 0 8px rgba(255, 181, 52, 0.3);
+      }
+
+      .input-group i {
+        position: absolute;
+
+        right: 15px;
+
+        top: 42px;
+
+        font-size: 18px;
+
+        color: #666;
+
+        cursor: pointer;
+      }
+
+      /* Remember */
+
+      .options {
+        display: flex;
+
+        justify-content: space-between;
+
+        align-items: center;
+
+        margin-bottom: 20px;
+
+        font-size: 14px;
+      }
+
+      .options a {
+        text-decoration: none;
+
+        color: #474fa0;
+      }
+
+      .options a:hover {
+        color: #ffb534;
+      }
+
+      /* Button */
+
+      .btn {
+        width: 100%;
+
+        height: 50px;
+
+        border: none;
+
+        border-radius: 8px;
+
+        background: #ffb534;
+
+        color: #fff;
+
+        font-size: 17px;
+
+        font-weight: 600;
+
+        cursor: pointer;
+
+        transition: 0.3s;
+      }
+
+      .btn:hover {
+        background: #e79c00;
+      }
+
+      /* Hide Microsoft Edge default password eye icon */
+
+      input[type="password"]::-ms-reveal,
+      input[type="password"]::-ms-clear {
+        display: none;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="login-card">
+      <span class="close-btn" id="closeBtn">&times;</span>
+
+      <div class="logo">Ridex</div>
+
+      <h2>Admin Login</h2>
+
+      <p class="subtitle">Administrator Access Only</p>
+
+      <form id="adminLogin">
+        <div class="input-group">
+          <label>Admin Username</label>
+
+          <input type="text" placeholder="Enter Username" required />
+
+          <i class="fas fa-user"></i>
+        </div>
+
+        <div class="input-group">
+          <label>Password</label>
+
+          <input
+            type="password"
+            id="password"
+            placeholder="Enter Password"
+            required
+          />
+
+          <i class="fas fa-eye-slash" id="togglePassword"></i>
+        </div>
+
+        <div class="options">
+          <label>
+            <input type="checkbox" />
+
+            Remember Me
+          </label>
+
+          <a href="../ForgotPassword.html"> Forgot Password? </a>
+        </div>
+
+        <button class="btn">Login</button>
+      </form>
+    </div>
+
+    <script>
+      // Close
+
+      document.getElementById("closeBtn").onclick = function () {
+        window.location.href = "../index.html";
+      };
+
+      // Show Password
+
+      const password = document.getElementById("password");
+
+      const toggle = document.getElementById("togglePassword");
+
+      toggle.onclick = function () {
+        if (password.type === "password") {
+          password.type = "text";
+
+          this.classList.replace("fa-eye-slash", "fa-eye");
+        } else {
+          password.type = "password";
+
+          this.classList.replace("fa-eye", "fa-eye-slash");
+        }
+      };
+
+      // Login
+
+      document.getElementById("adminLogin").onsubmit = function (e) {
+        e.preventDefault();
+
+        alert("Welcome Admin!");
+
+        window.location.href = "dashboard.html";
+      };
+    </script>
+  </body>
+</html>

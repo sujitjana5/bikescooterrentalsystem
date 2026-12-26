@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Book Bike | Bike & Scooter Rental</title>
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <!-- Boxicons -->
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Booking CSS -->
+    <link rel="stylesheet" href="../Book & Pay/booking.css" />
+  </head>
+
+  <body>
+    <!-- ================= SIDEBAR ================= -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-logo">
+        <i class="bx bxs-bicycle"></i>
+        <span>Ride<span class="logo-blue">Rent</span></span>
+      </div>
+
+      <div class="sidebar-menu">
+        <p class="menu-title">MAIN MENU</p>
+
+        <a href="../Dashboard/dashboard.html">
+          <i class="bx bxs-dashboard"></i>
+          <span>Dashboard</span>
+        </a>
+
+        <a href="../Availability/bike-availability.html">
+          <i class="bx bx-search-alt"></i>
+          <span>Check Availability</span>
+        </a>
+
+        <a href="../Book & Pay/booking.html" class="active">
+          <i class="bx bx-calendar-check"></i>
+          <span>My Bookings</span>
+        </a>
+
+        <a href="../Profile/profile.html">
+          <i class="bx bx-user"></i>
+          <span>My Profile</span>
+        </a>
+
+        <p class="menu-title account-title">ACCOUNT</p>
+
+        <a href="../Logout.html" class="logout-menu">
+          <i class="bx bx-log-out"></i>
+          <span>Logout</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- ================= MAIN CONTENT ================= -->
+    <main class="main-content">
+      <!-- ================= TOP HEADER ================= -->
+      <header class="top-header">
+        <div class="header-left">
+          <button class="menu-toggle" id="menuToggle">
+            <i class="bx bx-menu"></i>
+          </button>
+
+          <div class="page-title">
+            <h2>Book Bike</h2>
+            <p>Complete your rental booking</p>
+          </div>
+        </div>
+
+        <div class="header-right">
+          <div class="header-date">
+            <i class="bx bx-calendar"></i>
+            <span id="currentDate">Loading...</span>
+          </div>
+
+          <button class="notification-btn" id="notificationBtn">
+            <i class="bx bx-bell"></i>
+            <span class="notification-dot"></span>
+          </button>
+
+          <div class="header-profile" id="profileMenu">
+            <img
+              src="https://i.pravatar.cc/100?img=32"
+              alt="User"
+              id="headerUserImage"
+            />
+
+            <div class="header-user-info">
+              <strong id="headerUserName">Rahul Das</strong>
+              <span>User</span>
+            </div>
+
+            <i class="bx bx-chevron-down"></i>
+          </div>
+        </div>
+      </header>
+
+      <!-- ================= PAGE CONTENT ================= -->
+      <section class="booking-page">
+        <!-- Breadcrumb -->
+        <div class="breadcrumb">
+          <a href="../Dashboard/dashboard.html">
+            <i class="bx bx-home"></i>
+            Dashboard
+          </a>
+
+          <i class="bx bx-chevron-right"></i>
+
+          <a href="../Availability/bike-availability.html">
+            Check Availability
+          </a>
+
+          <i class="bx bx-chevron-right"></i>
+
+          <span>Book Bike</span>
+        </div>
+
+        <!-- Page Heading -->
+        <div class="booking-heading">
+          <div>
+            <h1>Complete Your Booking</h1>
+            <p>Review your bike details and rental information.</p>
+          </div>
+
+          <div class="secure-booking">
+            <i class="bx bx-shield-quarter"></i>
+            Secure Booking
+          </div>
+        </div>
+
+        <!-- ================= BOOKING LAYOUT ================= -->
+        <div class="booking-layout">
+          <!-- ================= LEFT SECTION ================= -->
+          <div class="booking-left">
+            <!-- Selected Bike -->
+            <div class="booking-card bike-summary-card">
+              <div class="card-title">
+                <div class="title-icon">
+                  <i class="bx bx-cycling"></i>
+                </div>
+
+                <div>
+                  <h3>Selected Bike</h3>
+                  <p>Your selected rental vehicle</p>
+                </div>
+              </div>
+
+              <div class="selected-bike">
+                <div class="bike-image">
+                  <img
+                    id="bikeImage"
+                    src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=900&q=80"
+                    alt="Selected Bike"
+                  />
+
+                  <span class="available-badge">
+                    <i class="bx bx-check-circle"></i>
+                    Available
+                  </span>
+                </div>
+
+                <div class="bike-information">
+                  <div class="bike-top">
+                    <div>
+                      <span class="bike-code" id="bikeCode"> B001 </span>
+
+                      <h2 id="bikeName">Yamaha R15</h2>
+
+                      <p id="bikeBrand">Yamaha</p>
+                    </div>
+
+                    <div class="bike-price">
+                      <strong id="bikePrice"> ₹600 </strong>
+
+                      <span>/ day</span>
+                    </div>
+                  </div>
+
+                  <div class="bike-features">
+                    <div>
+                      <i class="bx bx-category"></i>
+                      <span id="bikeType">Bike</span>
+                    </div>
+
+                    <div>
+                      <i class="bx bx-map"></i>
+                      <span id="bikeLocation">Mumbai</span>
+                    </div>
+
+                    <div>
+                      <i class="bx bx-user"></i>
+                      <span>2 Seater</span>
+                    </div>
+
+                    <div>
+                      <i class="bx bx-gas-pump"></i>
+                      <span>Petrol</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Rental Details -->
+            <div class="booking-card">
+              <div class="card-title">
+                <div class="title-icon">
+                  <i class="bx bx-calendar"></i>
+                </div>
+
+                <div>
+                  <h3>Rental Details</h3>
+                  <p>Select your pickup and return information</p>
+                </div>
+              </div>
+
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="pickupLocation">
+                    <i class="bx bx-map"></i>
+                    Pickup Location
+                  </label>
+
+                  <input
+                    type="text"
+                    id="pickupLocation"
+                    placeholder="Enter pickup location"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="pickupDate">
+                    <i class="bx bx-calendar"></i>
+                    Pickup Date
+                  </label>
+
+                  <input type="date" id="pickupDate" />
+                </div>
+
+                <div class="form-group">
+                  <label for="returnDate">
+                    <i class="bx bx-calendar-check"></i>
+                    Return Date
+                  </label>
+
+                  <input type="date" id="returnDate" />
+                </div>
+
+                <div class="form-group">
+                  <label for="pickupTime">
+                    <i class="bx bx-time"></i>
+                    Pickup Time
+                  </label>
+
+                  <input type="time" id="pickupTime" value="10:00" />
+                </div>
+              </div>
+
+              <div class="info-message">
+                <i class="bx bx-info-circle"></i>
+
+                <p>
+                  Please arrive at the selected pickup location at least 10
+                  minutes before your pickup time.
+                </p>
+              </div>
+            </div>
+
+            <!-- Customer Details -->
+            <div class="booking-card">
+              <div class="card-title">
+                <div class="title-icon">
+                  <i class="bx bx-user"></i>
+                </div>
+
+                <div>
+                  <h3>Customer Details</h3>
+                  <p>Your registered account information</p>
+                </div>
+              </div>
+
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="customerName"> Full Name </label>
+
+                  <input
+                    type="text"
+                    id="customerName"
+                    value="Rahul Das"
+                    placeholder="Enter full name"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="customerEmail"> Email Address </label>
+
+                  <input
+                    type="email"
+                    id="customerEmail"
+                    value="rahul@gmail.com"
+                    placeholder="Enter email address"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="customerPhone"> Phone Number </label>
+
+                  <input
+                    type="tel"
+                    id="customerPhone"
+                    value="9876543210"
+                    placeholder="Enter phone number"
+                    maxlength="10"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="customerId"> User ID </label>
+
+                  <input type="text" id="customerId" value="U001" readonly />
+                </div>
+              </div>
+            </div>
+
+            <!-- Important Information -->
+            <div class="booking-card important-card">
+              <div class="important-title">
+                <i class="bx bx-error-circle"></i>
+
+                <h3>Important Information</h3>
+              </div>
+
+              <ul>
+                <li>
+                  <i class="bx bx-check"></i>
+                  A valid driving licence may be required at pickup.
+                </li>
+
+                <li>
+                  <i class="bx bx-check"></i>
+                  The bike must be returned on or before the selected return
+                  date.
+                </li>
+
+                <li>
+                  <i class="bx bx-check"></i>
+                  The rental amount will be calculated based on the number of
+                  rental days.
+                </li>
+
+                <li>
+                  <i class="bx bx-check"></i>
+                  Please check the bike condition before starting your rental.
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- ================= RIGHT SECTION ================= -->
+          <div class="booking-right">
+            <!-- Price Summary -->
+            <div class="booking-card price-card">
+              <div class="card-title">
+                <div class="title-icon">
+                  <i class="bx bx-receipt"></i>
+                </div>
+
+                <div>
+                  <h3>Booking Summary</h3>
+                  <p>Review your rental charges</p>
+                </div>
+              </div>
+
+              <div class="summary-bike">
+                <div class="summary-bike-icon">
+                  <i class="bx bxs-bicycle"></i>
+                </div>
+
+                <div>
+                  <strong id="summaryBikeName"> Yamaha R15 </strong>
+
+                  <span id="summaryBikeCode"> B001 </span>
+                </div>
+              </div>
+
+              <div class="summary-details">
+                <div class="summary-row">
+                  <span>Price per day</span>
+
+                  <strong id="summaryPrice"> ₹600 </strong>
+                </div>
+
+                <div class="summary-row">
+                  <span>Rental Days</span>
+
+                  <strong id="rentalDays"> 1 Day </strong>
+                </div>
+
+                <div class="summary-row">
+                  <span>Pickup Date</span>
+
+                  <strong id="summaryPickup"> - </strong>
+                </div>
+
+                <div class="summary-row">
+                  <span>Return Date</span>
+
+                  <strong id="summaryReturn"> - </strong>
+                </div>
+
+                <div class="summary-row">
+                  <span>Security Deposit</span>
+
+                  <strong> ₹500 </strong>
+                </div>
+              </div>
+
+              <div class="summary-divider"></div>
+
+              <div class="total-row">
+                <div>
+                  <span>Total Rental Amount</span>
+
+                  <small>Excluding security deposit</small>
+                </div>
+
+                <strong id="totalAmount"> ₹600 </strong>
+              </div>
+
+              <div class="deposit-row">
+                <span>Security Deposit</span>
+
+                <strong>₹500</strong>
+              </div>
+
+              <div class="payable-row">
+                <span>Payable Now</span>
+
+                <strong id="payableAmount"> ₹1,100 </strong>
+              </div>
+
+              <button class="proceed-btn" id="proceedBtn">
+                <span>Proceed to Payment</span>
+
+                <i class="bx bx-right-arrow-alt"></i>
+              </button>
+
+              <div class="secure-payment">
+                <i class="bx bx-lock-alt"></i>
+
+                <span> Your payment information is secure </span>
+              </div>
+            </div>
+
+            <!-- Booking Support -->
+            <div class="booking-card support-card">
+              <div class="support-icon">
+                <i class="bx bx-support"></i>
+              </div>
+
+              <div>
+                <h4>Need Help?</h4>
+
+                <p>
+                  Contact our support team if you have any questions about your
+                  booking.
+                </p>
+
+                <a href="../Dashboard/dashboard.html">
+                  Back to Dashboard
+                  <i class="bx bx-right-arrow-alt"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= FOOTER ================= -->
+      <footer class="footer">
+        <p>© 2026 <strong>RideRent</strong>. All rights reserved.</p>
+
+        <div class="footer-links">
+          <a href="#">Privacy Policy</a>
+
+          <a href="#">Terms & Conditions</a>
+
+          <a href="#">Help & Support</a>
+        </div>
+      </footer>
+    </main>
+
+    <!-- Booking JavaScript -->
+    <script src="../Book & Pay/booking.js"></script>
+  </body>
+</html>

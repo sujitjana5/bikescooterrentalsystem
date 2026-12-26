@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>View Feedback</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <div class="feedback-wrapper">
+      <div class="feedback-header">
+        <div class="title">
+          <i class="fa-solid fa-comments"></i>
+
+          <h2>Customer Feedback</h2>
+        </div>
+
+        <div class="search-box">
+          <input
+            type="text"
+            id="searchFeedback"
+            placeholder="Search Customer..."
+          />
+
+          <button>
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="table-container">
+        <table id="feedbackTable">
+          <thead>
+            <tr>
+              <th>Feedback ID</th>
+              <th>Customer Name</th>
+              <th>Email</th>
+              <th>Bike</th>
+              <th>Rating</th>
+              <th>Feedback</th>
+              <th>Date</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>F001</td>
+
+              <td>Rahul Das</td>
+
+              <td>rahul@gmail.com</td>
+
+              <td>Yamaha R15</td>
+
+              <td>⭐⭐⭐⭐⭐</td>
+
+              <td>Excellent service and well maintained bike.</td>
+
+              <td>20/07/2025</td>
+            </tr>
+
+            <tr>
+              <td>F002</td>
+
+              <td>Amit Roy</td>
+
+              <td>amit@gmail.com</td>
+
+              <td>Duke 390</td>
+
+              <td>⭐⭐⭐⭐</td>
+
+              <td>Good experience but delivery was late.</td>
+
+              <td>22/07/2025</td>
+            </tr>
+
+            <tr>
+              <td>F003</td>
+
+              <td>Sneha Paul</td>
+
+              <td>sneha@gmail.com</td>
+
+              <td>Honda Activa</td>
+
+              <td>⭐⭐⭐⭐⭐</td>
+
+              <td>Affordable rent and friendly staff.</td>
+
+              <td>25/07/2025</td>
+            </tr>
+
+            <tr>
+              <td>F004</td>
+
+              <td>Rakesh Kumar</td>
+
+              <td>rakesh@gmail.com</td>
+
+              <td>Apache RTR 310</td>
+
+              <td>⭐⭐⭐</td>
+
+              <td>Bike condition was average.</td>
+
+              <td>28/07/2025</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="buttons">
+        <button
+          class="back-btn"
+          onclick="window.location.href = '../dashboard.html'"
+        >
+          <i class="fa-solid fa-arrow-left"></i>
+
+          Back Dashboard
+        </button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

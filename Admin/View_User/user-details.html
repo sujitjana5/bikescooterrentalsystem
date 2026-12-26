@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>View Users</title>
+
+    <link rel="stylesheet" href="style.css" />  
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <div class="user-wrapper">
+      <div class="user-header">
+        <div class="title">
+          <i class="fa-solid fa-users"></i>
+
+          <h2>Registered Users</h2>
+        </div>
+
+        <div class="search-box">
+          <input type="text" id="searchUser" placeholder="Search User..." />
+
+          <button id="searchBtn">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="table-container">
+        <table id="userTable">
+          <thead>
+            <tr>
+              <th>Photo</th>
+              <th>User ID</th>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Phone</th>
+              <th>Gender</th>
+              <th>City</th>
+              <th>Registered Date</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>
+                <img src="https://i.pravatar.cc/60?img=11" class="user-img" />
+              </td>
+
+              <td>U001</td>
+
+              <td>Rahul Das</td>
+
+              <td>rahul@gmail.com</td>
+
+              <td>9876543210</td>
+
+              <td>Male</td>
+
+              <td>Kolkata</td>
+
+              <td>20-07-2025</td>
+            </tr>
+
+            <tr>
+              <td>
+                <img src="https://i.pravatar.cc/60?img=32" class="user-img" />
+              </td>
+
+              <td>U002</td>
+
+              <td>Sneha Roy</td>
+
+              <td>sneha@gmail.com</td>
+
+              <td>9123456780</td>
+
+              <td>Female</td>
+
+              <td>Durgapur</td>
+
+              <td>22-07-2025</td>
+            </tr>
+
+            <tr>
+              <td>
+                <img src="https://i.pravatar.cc/60?img=15" class="user-img" />
+              </td>
+
+              <td>U003</td>
+
+              <td>Amit Kumar</td>
+
+              <td>amit@gmail.com</td>
+
+              <td>9988776655</td>
+
+              <td>Male</td>
+
+              <td>Asansol</td>
+
+              <td>25-07-2025</td>
+            </tr>
+
+            <tr>
+              <td>
+                <img src="https://i.pravatar.cc/60?img=45" class="user-img" />
+              </td>
+
+              <td>U004</td>
+
+              <td>Priya Sharma</td>
+
+              <td>priya@gmail.com</td>
+
+              <td>9871234567</td>
+
+              <td>Female</td>
+
+              <td>Siliguri</td>
+
+              <td>28-07-2025</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="buttons">
+        <button class="back-btn">
+          <i class="fa-solid fa-arrow-left"></i>
+
+          Back Dashboard
+        </button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

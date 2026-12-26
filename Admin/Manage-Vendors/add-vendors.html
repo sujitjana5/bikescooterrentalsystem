@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Add Vendor</title>
+
+    <link rel="stylesheet" href="CSS/add.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="card">
+        <div class="card-header">
+          <i class="fa-solid fa-store"></i>
+
+          <h2>Add New Vendor</h2>
+        </div>
+
+        <form id="vendorForm">
+          <div class="form-grid">
+            <!-- Left Side -->
+
+            <div class="left-section">
+              <div class="profile">
+                <img
+                  src="https://cdn-icons-png.flaticon.com/512/1077/1077012.png"
+                  id="previewImage"
+                />
+
+                <input type="file" id="vendorImage" />
+              </div>
+
+              <div class="input-group">
+                <label>Vendor ID</label>
+
+                <input type="text" value="V004" readonly />
+              </div>
+
+              <div class="input-group">
+                <label>Vendor Name</label>
+
+                <input type="text" placeholder="Enter Vendor Name" required />
+              </div>
+
+              <div class="input-group">
+                <label>Owner Name</label>
+
+                <input type="text" placeholder="Enter Owner Name" required />
+              </div>
+
+              <div class="input-group">
+                <label>Email</label>
+
+                <input type="email" placeholder="Enter Email" required />
+              </div>
+            </div>
+
+            <!-- Right Side -->
+
+            <div class="right-section">
+              <div class="input-group">
+                <label>Phone Number</label>
+
+                <input type="tel" placeholder="Enter Phone Number" required />
+              </div>
+
+              <div class="input-group">
+                <label>City</label>
+
+                <input type="text" placeholder="Enter City" required />
+              </div>
+
+              <div class="input-group">
+                <label>Address</label>
+
+                <textarea
+                  rows="3"
+                  placeholder="Enter Address"
+                  required
+                ></textarea>
+              </div>
+
+              <div class="input-group">
+                <label>Username</label>
+
+                <input type="text" placeholder="Create Username" required />
+              </div>
+
+              <div class="input-group">
+                <label>Password</label>
+
+                <input
+                  type="password"
+                  id="password"
+                  placeholder="Create Password"
+                  required
+                />
+              </div>
+
+              <div class="input-group">
+                <label>Confirm Password</label>
+
+                <input
+                  type="password"
+                  id="confirmPassword"
+                  placeholder="Confirm Password"
+                  required
+                />
+              </div>
+
+              <div class="input-group">
+                <label>Status</label>
+
+                <select>
+                  <option>Active</option>
+
+                  <option>Inactive</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="buttons">
+            <button type="submit" class="save-btn">
+              <i class="fa-solid fa-floppy-disk"></i>
+
+              Save Vendor
+            </button>
+
+            <button type="reset" class="reset-btn">
+              <i class="fa-solid fa-rotate"></i>
+
+              Reset
+            </button>
+            <button
+              type="button"
+              class="back-btn"
+              onclick="window.location.href = 'manage-vendor.html'"
+            >
+              Back
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <script src="Javascript/add.js"></script>
+  </body>
+</html>

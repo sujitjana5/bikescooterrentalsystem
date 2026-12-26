@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Delete Vendor</title>
+
+    <link rel="stylesheet" href="CSS/delete.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <div class="delete-card">
+      <div class="delete-header">
+        <i class="fa-solid fa-trash"></i>
+
+        <h2>Delete Vendor</h2>
+      </div>
+
+      <div class="warning">
+        <i class="fa-solid fa-circle-exclamation"></i>
+
+        <h3>Warning!</h3>
+
+        <p>Are you sure you want to delete this vendor?</p>
+      </div>
+
+      <div class="vendor-profile">
+        <img src="https://i.pravatar.cc/180?img=12" alt="Vendor" />
+
+        <h3>Rahul Motors</h3>
+
+        <span>Vendor ID : V001</span>
+      </div>
+
+      <div class="vendor-details">
+        <p><strong>Owner :</strong> Rahul Das</p>
+
+        <p><strong>Email :</strong> rahul@gmail.com</p>
+
+        <p><strong>Phone :</strong> 9876543210</p>
+
+        <p><strong>City :</strong> Kolkata</p>
+
+        <p><strong>Status :</strong> Active</p>
+      </div>
+
+      <div class="buttons">
+        <button id="deleteBtn" class="delete-btn">
+          <i class="fa-solid fa-trash"></i>
+
+          Delete Vendor
+        </button>
+
+        <button id="cancelBtn" class="cancel-btn">
+          <i class="fa-solid fa-xmark"></i>
+
+          Cancel
+        </button>
+
+        <button
+          class="back-btn"
+          onclick="window.location.href = 'manage-vendor.html'"
+        >
+          <i class="fa-solid fa-arrow-left"></i>
+
+          Back
+        </button>
+      </div>
+    </div>
+
+    <script src="Javascript/delete.js"></script>
+  </body>
+</html>

@@ -1,0 +1,151 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+
+  background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+}
+
+/*=========================
+Logout Card
+=========================*/
+
+.logout-card {
+  width: 420px;
+  background: #fff;
+  border-radius: 18px;
+  padding: 40px 30px;
+  text-align: center;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+
+  animation: popup 0.5s ease;
+}
+
+@keyframes popup {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/*=========================
+Logout Icon
+=========================*/
+
+.logout-icon {
+  width: 90px;
+  height: 90px;
+
+  margin: 0 auto 20px;
+
+  border-radius: 50%;
+
+  background: #ffebee;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logout-icon i {
+  font-size: 42px;
+  color: #e53935;
+}
+
+/*=========================
+Heading
+=========================*/
+
+.logout-card h2 {
+  font-size: 32px;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.logout-card p {
+  color: #666;
+  font-size: 16px;
+  line-height: 26px;
+  margin-bottom: 30px;
+}
+
+/*=========================
+Buttons
+=========================*/
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.logout-btn,
+.cancel-btn {
+  border: none;
+  padding: 12px 22px;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.logout-btn {
+  background: #e53935;
+}
+
+.logout-btn:hover {
+  background: #c62828;
+}
+
+.cancel-btn {
+  background: #6c757d;
+}
+
+.cancel-btn:hover {
+  background: #495057;
+}
+
+/*=========================
+Responsive
+=========================*/
+
+@media (max-width: 500px) {
+  .logout-card {
+    width: 95%;
+    padding: 30px 20px;
+  }
+
+  .buttons {
+    flex-direction: column;
+  }
+
+  .logout-btn,
+  .cancel-btn {
+    width: 100%;
+  }
+
+  .logout-card h2 {
+    font-size: 28px;
+  }
+
+  .logout-card p {
+    font-size: 15px;
+  }
+}

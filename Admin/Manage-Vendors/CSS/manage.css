@@ -1,0 +1,246 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f4f7fb;
+  padding: 30px;
+}
+
+/*==========================
+Main Container
+==========================*/
+
+.vendor-wrapper {
+  width: 100%;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+/*==========================
+Header
+==========================*/
+
+.vendor-header {
+  background: linear-gradient(135deg, #3f51b5, #5c6bc0);
+  color: #fff;
+  padding: 20px 30px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.title i {
+  font-size: 28px;
+}
+
+.title h2 {
+  font-size: 28px;
+  font-weight: 600;
+}
+
+/*==========================
+Search Box
+==========================*/
+
+.search-container {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.search-container input {
+  width: 260px;
+  border: none;
+  outline: none;
+  padding: 12px 15px;
+  font-size: 15px;
+}
+
+.search-container button {
+  border: none;
+  background: #ff9800;
+  color: #fff;
+  padding: 12px 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-container button:hover {
+  background: #e68900;
+}
+
+/*==========================
+Table
+==========================*/
+
+.table-container {
+  overflow-x: auto;
+  padding: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background: #263238;
+  color: #fff;
+}
+
+thead th {
+  padding: 16px;
+  text-align: left;
+  font-size: 15px;
+}
+
+tbody td {
+  padding: 16px;
+  border-bottom: 1px solid #eee;
+  vertical-align: middle;
+}
+
+tbody tr {
+  transition: 0.3s;
+}
+
+tbody tr:hover {
+  background: #f8f9fc;
+}
+
+/*==========================
+Vendor Image
+==========================*/
+
+.vendor-img {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #3f51b5;
+}
+
+/*==========================
+Status
+==========================*/
+
+.active {
+  background: #d4edda;
+  color: #155724;
+  padding: 6px 15px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.inactive {
+  background: #f8d7da;
+  color: #721c24;
+  padding: 6px 15px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/*==========================
+Buttons
+==========================*/
+
+.add-small,
+.edit-btn,
+.delete-btn {
+  text-decoration: none;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  margin-right: 5px;
+  transition: 0.3s;
+  display: inline-block;
+}
+
+.add-small {
+  background: #28a745;
+}
+
+.add-small:hover {
+  background: #218838;
+}
+
+.edit-btn {
+  background: #ff9800;
+}
+
+.edit-btn:hover {
+  background: #e68900;
+}
+
+.delete-btn {
+  background: #e53935;
+}
+
+.delete-btn:hover {
+  background: #c62828;
+}
+
+/*==========================
+Responsive
+==========================*/
+
+@media (max-width: 900px) {
+  .vendor-header {
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-start;
+  }
+
+  .search-container {
+    width: 100%;
+  }
+
+  .search-container input {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 15px;
+  }
+
+  table {
+    font-size: 14px;
+  }
+
+  .add-small,
+  .edit-btn,
+  .delete-btn {
+    display: block;
+    width: 100%;
+    margin-bottom: 8px;
+    text-align: center;
+  }
+
+  .vendor-img {
+    width: 45px;
+    height: 45px;
+  }
+}
