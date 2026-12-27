@@ -1,0 +1,711 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Vendor Dashboard | Bike Rental System</title>
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <!-- Vendor Dashboard CSS -->
+    <link rel="stylesheet" href="css/dashboard.css" />
+  </head>
+
+  <body>
+    <!-- =====================================================
+       SIDEBAR START
+  ====================================================== -->
+
+    <aside class="sidebar">
+      <!-- Logo -->
+
+      <div class="logo">
+        <i class="fa-solid fa-motorcycle"></i>
+
+        <h2>Vendor Panel</h2>
+
+        <p>Bike Rental System</p>
+      </div>
+
+      <!-- Menu -->
+
+      <ul class="menu">
+        <!-- Dashboard -->
+
+        <li class="active">
+          <a href="dash.html">
+            <i class="fa-solid fa-house"></i>
+
+            <span>Dashboard</span>
+          </a>
+        </li>
+
+        <!-- My Profile -->
+
+        <li>
+          <a href="Profile/profile.html">
+            <i class="fa-solid fa-user"></i>
+
+            <span>My Profile</span>
+          </a>
+        </li>
+
+        <!-- Manage Bikes -->
+
+        <li>
+          <a href="Manage-Bike/manage-bikes.html">
+            <i class="fa-solid fa-motorcycle"></i>
+
+            <span>Manage Bikes</span>
+          </a>
+        </li>
+
+        <!-- View Bookings -->
+
+        <li>
+          <a href="View-Booking/booking.html">
+            <i class="fa-solid fa-calendar-check"></i>
+
+            <span>View Bookings</span>
+          </a>
+        </li>
+
+        <!-- Logout -->
+
+        <li>
+          <a href="Logout.html">
+            <i class="fa-solid fa-right-from-bracket"></i>
+
+            <span>Logout</span>
+          </a>
+        </li>
+      </ul>
+
+      <!-- Vendor Card -->
+
+      <div class="vendor-card">
+        <img
+          src="https://i.pravatar.cc/100?img=12"
+          alt="Vendor"
+          id="sidebarVendorImage"
+        />
+
+        <h4 id="sidebarVendorName">Rahul Motors</h4>
+
+        <p>
+          Vendor ID :
+          <span id="sidebarVendorId"> V001 </span>
+        </p>
+
+        <span class="status active-status"> ● Active </span>
+      </div>
+    </aside>
+
+    <!-- =====================================================
+       SIDEBAR END
+  ====================================================== -->
+
+    <!-- =====================================================
+       MAIN CONTENT START
+  ====================================================== -->
+
+    <main class="main-content">
+      <!-- =================================================
+         TOP HEADER
+    ================================================== -->
+
+      <header class="top-header">
+        <!-- Mobile Menu Button -->
+
+        <button class="menu-btn" id="menuBtn" type="button">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <!-- Search -->
+
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+
+          <input
+            type="text"
+            id="dashboardSearch"
+            placeholder="Search bikes, bookings..."
+          />
+        </div>
+
+        <!-- Header Right -->
+
+        <div class="header-right">
+          <!-- Date -->
+
+          <div class="date">
+            <i class="fa-solid fa-calendar-days"></i>
+
+            <span id="currentDate"></span>
+          </div>
+
+          <!-- Notification -->
+
+          <div class="notification">
+            <i class="fa-solid fa-bell"></i>
+
+            <span class="notification-count"> 3 </span>
+          </div>
+
+          <!-- Vendor Profile -->
+
+          <div class="profile-menu">
+            <img
+              src="https://i.pravatar.cc/100?img=12"
+              alt="Vendor"
+              id="headerVendorImage"
+            />
+
+            <div class="profile-info">
+              <h4 id="headerVendorName">Rahul Motors</h4>
+
+              <span> Vendor </span>
+            </div>
+
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+        </div>
+      </header>
+
+      <!-- =================================================
+         DASHBOARD CONTENT
+    ================================================== -->
+
+      <section class="dashboard-content">
+        <!-- =================================================
+           1. WELCOME BANNER
+      ================================================== -->
+
+        <section class="welcome-banner">
+          <div class="banner-content">
+            <h1>
+              <span id="greeting"> Welcome Back </span>,
+
+              <span id="dashboardVendorName"> Rahul Motors </span>
+
+              👋
+            </h1>
+
+            <p>Manage your bikes and view customer bookings from one place.</p>
+          </div>
+        </section>
+
+        <!-- =================================================
+           2. SUMMARY CARDS
+      ================================================== -->
+
+        <section class="summary-cards">
+          <!-- Total Bikes -->
+
+          <div class="summary-card">
+            <div class="summary-icon blue">
+              <i class="fa-solid fa-motorcycle"></i>
+            </div>
+
+            <div class="summary-content">
+              <span> Total Bikes </span>
+
+              <strong id="totalBikes"> 12 </strong>
+
+              <small> All registered bikes </small>
+            </div>
+          </div>
+
+          <!-- Available Bikes -->
+
+          <div class="summary-card">
+            <div class="summary-icon green">
+              <i class="fa-solid fa-circle-check"></i>
+            </div>
+
+            <div class="summary-content">
+              <span> Available Bikes </span>
+
+              <strong id="availableBikes"> 7 </strong>
+
+              <small> Ready for booking </small>
+            </div>
+          </div>
+
+          <!-- Booked Bikes -->
+
+          <div class="summary-card">
+            <div class="summary-icon orange">
+              <i class="fa-solid fa-clock"></i>
+            </div>
+
+            <div class="summary-content">
+              <span> Booked Bikes </span>
+
+              <strong id="bookedBikes"> 5 </strong>
+
+              <small> Currently booked </small>
+            </div>
+          </div>
+
+          <!-- Current Bookings -->
+
+          <div class="summary-card">
+            <div class="summary-icon purple">
+              <i class="fa-solid fa-calendar-check"></i>
+            </div>
+
+            <div class="summary-content">
+              <span> Current Bookings </span>
+
+              <strong id="currentBookings"> 5 </strong>
+
+              <small> Active customer bookings </small>
+            </div>
+          </div>
+        </section>
+
+        <!-- =================================================
+           3. MY BIKES
+      ================================================== -->
+
+        <section class="dashboard-section">
+          <!-- Section Heading -->
+
+          <div class="section-heading">
+            <div>
+              <h2>My Bikes</h2>
+
+              <p>Bikes registered under your vendor account</p>
+            </div>
+
+            <a href="Manage-Bike/manage-bikes.html" class="view-all-btn">
+              View All Bikes
+
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+
+          <!-- Bike Table -->
+
+          <div class="table-container">
+            <table class="bike-table">
+              <thead>
+                <tr>
+                  <th>Bike ID</th>
+
+                  <th>Bike Name</th>
+
+                  <th>Brand</th>
+
+                  <th>Model</th>
+
+                  <th>Rent / Day</th>
+
+                  <th>Status</th>
+
+                  <th>Action</th>
+                </tr>
+              </thead>
+
+              <tbody>
+                <!-- Bike 1 -->
+
+                <tr>
+                  <td>B001</td>
+
+                  <td>
+                    <div class="bike-name">
+                      <img
+                        src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=100"
+                        alt="Yamaha R15"
+                      />
+
+                      <span> Yamaha R15 </span>
+                    </div>
+                  </td>
+
+                  <td>Yamaha</td>
+
+                  <td>2024</td>
+
+                  <td>₹600</td>
+
+                  <td>
+                    <span class="bike-status available"> Available </span>
+                  </td>
+
+                  <td>
+                    <a
+                      href="Manage-Bike/manage-bikes.html"
+                      class="table-action"
+                    >
+                      View
+                    </a>
+                  </td>
+                </tr>
+
+                <!-- Bike 2 -->
+
+                <tr>
+                  <td>B002</td>
+
+                  <td>
+                    <div class="bike-name">
+                      <img
+                        src="https://images.unsplash.com/photo-1558980394-0f5c7f0b5d3e?w=100"
+                        alt="Duke 390"
+                      />
+
+                      <span> Duke 390 </span>
+                    </div>
+                  </td>
+
+                  <td>KTM</td>
+
+                  <td>2023</td>
+
+                  <td>₹900</td>
+
+                  <td>
+                    <span class="bike-status booked"> Booked </span>
+                  </td>
+
+                  <td>
+                    <a
+                      href="Manage-Bike/manage-bikes.html"
+                      class="table-action"
+                    >
+                      View
+                    </a>
+                  </td>
+                </tr>
+
+                <!-- Bike 3 -->
+
+                <tr>
+                  <td>B003</td>
+
+                  <td>
+                    <div class="bike-name">
+                      <img
+                        src="https://images.unsplash.com/photo-1591637333184-19aa84b3e01f?w=100"
+                        alt="Apache RTR 310"
+                      />
+
+                      <span> Apache RTR 310 </span>
+                    </div>
+                  </td>
+
+                  <td>TVS</td>
+
+                  <td>2024</td>
+
+                  <td>₹550</td>
+
+                  <td>
+                    <span class="bike-status available"> Available </span>
+                  </td>
+
+                  <td>
+                    <a
+                      href="Manage-Bike/manage-bikes.html"
+                      class="table-action"
+                    >
+                      View
+                    </a>
+                  </td>
+                </tr>
+
+                <!-- Bike 4 -->
+
+                <tr>
+                  <td>B004</td>
+
+                  <td>
+                    <div class="bike-name">
+                      <img
+                        src="https://images.unsplash.com/photo-1558981852-426c6c22a060?w=100"
+                        alt="Classic 350"
+                      />
+
+                      <span> Classic 350 </span>
+                    </div>
+                  </td>
+
+                  <td>Royal Enfield</td>
+
+                  <td>2024</td>
+
+                  <td>₹1200</td>
+
+                  <td>
+                    <span class="bike-status booked"> Booked </span>
+                  </td>
+
+                  <td>
+                    <a
+                      href="Manage-Bike/manage-bikes.html"
+                      class="table-action"
+                    >
+                      View
+                    </a>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- =================================================
+           4. CURRENT BOOKINGS
+      ================================================== -->
+
+        <section class="dashboard-section booking-section">
+          <!-- Section Heading -->
+
+          <div class="section-heading">
+            <div>
+              <h2>Current Bookings</h2>
+
+              <p>Customers currently booking your bikes</p>
+            </div>
+
+            <a href="View-Booking/booking.html" class="view-all-btn">
+              View All Bookings
+
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+
+          <!-- Booking Table -->
+
+          <div class="table-container">
+            <table class="booking-table">
+              <thead>
+                <tr>
+                  <th>Booking ID</th>
+
+                  <th>Customer</th>
+
+                  <th>Bike</th>
+
+                  <th>Pickup Date</th>
+
+                  <th>Return Date</th>
+
+                  <th>Status</th>
+
+                  <th>Action</th>
+                </tr>
+              </thead>
+
+              <tbody>
+                <!-- Booking 1 -->
+
+                <tr>
+                  <td>BK001</td>
+
+                  <td>
+                    <div class="customer-info">
+                      <img
+                        src="https://i.pravatar.cc/100?img=11"
+                        alt="Amit Roy"
+                      />
+
+                      <div>
+                        <strong> Amit Roy </strong>
+
+                        <span> amit@gmail.com </span>
+                      </div>
+                    </div>
+                  </td>
+
+                  <td>
+                    <span class="bike-text">
+                      <i class="fa-solid fa-motorcycle"></i>
+
+                      Duke 390
+                    </span>
+                  </td>
+
+                  <td>15 Aug 2026</td>
+
+                  <td>17 Aug 2026</td>
+
+                  <td>
+                    <span class="booking-status active"> Active </span>
+                  </td>
+
+                  <td>
+                    <a
+                      href="View-Booking/booking-details.html?id=BK001"
+                      class="booking-view-btn"
+                    >
+                      View
+                    </a>
+                  </td>
+                </tr>
+
+                <!-- Booking 2 -->
+
+                <tr>
+                  <td>BK002</td>
+
+                  <td>
+                    <div class="customer-info">
+                      <img
+                        src="https://i.pravatar.cc/100?img=12"
+                        alt="Rahul Das"
+                      />
+
+                      <div>
+                        <strong> Rahul Das </strong>
+
+                        <span> rahul@gmail.com </span>
+                      </div>
+                    </div>
+                  </td>
+
+                  <td>
+                    <span class="bike-text">
+                      <i class="fa-solid fa-motorcycle"></i>
+
+                      Yamaha R15
+                    </span>
+                  </td>
+
+                  <td>16 Aug 2026</td>
+
+                  <td>18 Aug 2026</td>
+
+                  <td>
+                    <span class="booking-status active"> Active </span>
+                  </td>
+
+                  <td>
+                    <a
+                      href="View-Booking/booking-details.html?id=BK002"
+                      class="booking-view-btn"
+                    >
+                      View
+                    </a>
+                  </td>
+                </tr>
+
+                <!-- Booking 3 -->
+
+                <tr>
+                  <td>BK003</td>
+
+                  <td>
+                    <div class="customer-info">
+                      <img
+                        src="https://i.pravatar.cc/100?img=32"
+                        alt="Sneha Paul"
+                      />
+
+                      <div>
+                        <strong> Sneha Paul </strong>
+
+                        <span> sneha@gmail.com </span>
+                      </div>
+                    </div>
+                  </td>
+
+                  <td>
+                    <span class="bike-text">
+                      <i class="fa-solid fa-motorcycle"></i>
+
+                      Apache RTR 310
+                    </span>
+                  </td>
+
+                  <td>17 Aug 2026</td>
+
+                  <td>20 Aug 2026</td>
+
+                  <td>
+                    <span class="booking-status pending"> Pending </span>
+                  </td>
+
+                  <td>
+                    <a
+                      href="View-Booking/booking-details.html?id=BK003"
+                      class="booking-view-btn"
+                    >
+                      View
+                    </a>
+                  </td>
+                </tr>
+
+                <!-- Booking 4 -->
+
+                <tr>
+                  <td>BK004</td>
+
+                  <td>
+                    <div class="customer-info">
+                      <img
+                        src="https://i.pravatar.cc/100?img=45"
+                        alt="Suman Ghosh"
+                      />
+
+                      <div>
+                        <strong> Suman Ghosh </strong>
+
+                        <span> suman@gmail.com </span>
+                      </div>
+                    </div>
+                  </td>
+
+                  <td>
+                    <span class="bike-text">
+                      <i class="fa-solid fa-motorcycle"></i>
+
+                      Classic 350
+                    </span>
+                  </td>
+
+                  <td>18 Aug 2026</td>
+
+                  <td>21 Aug 2026</td>
+
+                  <td>
+                    <span class="booking-status active"> Active </span>
+                  </td>
+
+                  <td>
+                    <a
+                      href="View-Booking/booking-details.html?id=BK004"
+                      class="booking-view-btn"
+                    >
+                      View
+                    </a>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+
+     
+
+    <!-- =====================================================
+       MAIN CONTENT END
+  ====================================================== -->
+
+    <!-- =====================================================
+       JAVASCRIPT
+  ====================================================== -->
+
+    <script src="js/dashboard.js"></script>
+  </body>
+</html>

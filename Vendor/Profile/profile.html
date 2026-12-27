@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>My Profile | Vendor Panel</title>
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <!-- Profile CSS -->
+    <link rel="stylesheet" href="css/profile.css" />
+  </head>
+
+  <body>
+    <!-- =====================================================
+       SIDEBAR START
+  ====================================================== -->
+
+    <aside class="sidebar">
+      <!-- Logo -->
+      <div class="logo">
+        <i class="fa-solid fa-motorcycle"></i>
+
+        <h2>Vendor Panel</h2>
+
+        <p>Bike Rental System</p>
+      </div>
+
+      <!-- Menu -->
+      <ul class="menu">
+        <!-- Dashboard -->
+        <li>
+          <a href="../dash.html">
+            <i class="fa-solid fa-house"></i>
+
+            <span>Dashboard</span>
+          </a>
+        </li>
+
+        <!-- My Profile -->
+        <li class="active">
+          <a href="profile.html">
+            <i class="fa-solid fa-user"></i>
+
+            <span>My Profile</span>
+          </a>
+        </li>
+
+        <!-- Manage Bikes -->
+        <li>
+          <a href="../Manage-Bike/manage-bikes.html">
+            <i class="fa-solid fa-motorcycle"></i>
+
+            <span>Manage Bikes</span>
+          </a>
+        </li>
+
+        <!-- Current Bookings -->
+        <li>
+          <a href="../View-Booking/booking.html">
+            <i class="fa-solid fa-calendar-check"></i>
+
+            <span>Current Bookings</span>
+          </a>
+        </li>
+
+        <!-- Booking History -->
+        <li>
+          <a href="../View-Booking/booking-history.html">
+            <i class="fa-solid fa-clock-rotate-left"></i>
+
+            <span>Booking History</span>
+          </a>
+        </li>
+
+        <!-- Logout -->
+        <li>
+          <a href="../Logout.html">
+            <i class="fa-solid fa-right-from-bracket"></i>
+
+            <span>Logout</span>
+          </a>
+        </li>
+      </ul>
+
+      <!-- Vendor Card -->
+      <div class="vendor-card">
+        <img
+          src="https://i.pravatar.cc/100?img=12"
+          alt="Vendor"
+          id="sidebarVendorImage"
+        />
+
+        <h4 id="sidebarVendorName">Rahul Motors</h4>
+
+        <p>
+          Vendor ID :
+          <span id="sidebarVendorId">V001</span>
+        </p>
+
+        <span class="status active-status"> ● Active </span>
+      </div>
+    </aside>
+
+    <!-- =====================================================
+       SIDEBAR END
+  ====================================================== -->
+
+    <!-- =====================================================
+       MAIN CONTENT START
+  ====================================================== -->
+
+    <main class="main-content">
+      <!-- =================================================
+         TOP HEADER
+    ================================================== -->
+
+      <header class="top-header">
+        <!-- Page Title -->
+        <div class="page-title">
+          <h1>My Profile</h1>
+
+          <p>View and manage your vendor account information</p>
+        </div>
+
+        <!-- Header Right -->
+        <div class="header-right">
+          <!-- Date -->
+          <div class="date">
+            <i class="fa-solid fa-calendar-days"></i>
+
+            <span id="currentDate"></span>
+          </div>
+
+          <!-- Notification -->
+          <div class="notification">
+            <i class="fa-solid fa-bell"></i>
+
+            <span class="notification-count"> 3 </span>
+          </div>
+
+          <!-- Profile Menu -->
+          <div class="profile-menu">
+            <img
+              src="https://i.pravatar.cc/100?img=12"
+              alt="Vendor"
+              id="headerVendorImage"
+            />
+
+            <div class="profile-info">
+              <h4 id="headerVendorName">Rahul Motors</h4>
+
+              <span> Vendor </span>
+            </div>
+
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+        </div>
+      </header>
+
+      <!-- =================================================
+         PROFILE CONTENT
+    ================================================== -->
+
+      <section class="profile-container">
+        <!-- =================================================
+           1. PROFILE HEADER
+      ================================================== -->
+
+        <div class="profile-header-card">
+          <div class="profile-header-left">
+            <!-- Vendor Photo -->
+            <div class="profile-image">
+              <img
+                src="https://i.pravatar.cc/150?img=12"
+                alt="Vendor Profile"
+                id="profileImage"
+              />
+
+              <span class="online-dot"></span>
+            </div>
+
+            <!-- Vendor Main Details -->
+            <div class="profile-heading">
+              <h2 id="vendorName">Rahul Motors</h2>
+
+              <p id="ownerName">Owner: Rahul Das</p>
+
+              <div class="vendor-meta">
+                <span>
+                  <i class="fa-solid fa-id-card"></i>
+
+                  Vendor ID:
+
+                  <strong id="vendorId"> V001 </strong>
+                </span>
+
+                <span class="profile-status">
+                  <i class="fa-solid fa-circle"></i>
+
+                  Active
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Edit Profile -->
+          <div class="profile-header-action">
+            <a href="edit-profile.html" class="edit-profile-btn">
+              <i class="fa-solid fa-pen"></i>
+
+              Edit Profile
+            </a>
+          </div>
+        </div>
+
+        <!-- =================================================
+           2. PERSONAL + BUSINESS INFORMATION
+      ================================================== -->
+
+        <div class="profile-grid">
+          <!-- =================================================
+             PERSONAL INFORMATION
+        ================================================== -->
+
+          <div class="profile-card">
+            <!-- Card Heading -->
+            <div class="card-title">
+              <div class="title-icon">
+                <i class="fa-solid fa-user"></i>
+              </div>
+
+              <div>
+                <h3>Personal Information</h3>
+
+                <p>Your personal contact details</p>
+              </div>
+            </div>
+
+            <!-- Information List -->
+            <div class="information-list">
+              <!-- Owner Name -->
+              <div class="info-item">
+                <div class="info-icon">
+                  <i class="fa-solid fa-user"></i>
+                </div>
+
+                <div class="info-content">
+                  <span> Owner Name </span>
+
+                  <strong id="profileOwnerName"> Rahul Das </strong>
+                </div>
+              </div>
+
+              <!-- Email -->
+              <div class="info-item">
+                <div class="info-icon">
+                  <i class="fa-solid fa-envelope"></i>
+                </div>
+
+                <div class="info-content">
+                  <span> Email Address </span>
+
+                  <strong id="profileEmail"> rahul@gmail.com </strong>
+                </div>
+              </div>
+
+              <!-- Phone -->
+              <div class="info-item">
+                <div class="info-icon">
+                  <i class="fa-solid fa-phone"></i>
+                </div>
+
+                <div class="info-content">
+                  <span> Phone Number </span>
+
+                  <strong id="profilePhone"> 9876543210 </strong>
+                </div>
+              </div>
+
+              <!-- Alternate Phone -->
+              <div class="info-item">
+                <div class="info-icon">
+                  <i class="fa-solid fa-mobile-screen-button"></i>
+                </div>
+
+                <div class="info-content">
+                  <span> Alternate Phone </span>
+
+                  <strong id="profileAlternatePhone"> 9876501234 </strong>
+                </div>
+              </div>
+
+              <!-- City -->
+              <div class="info-item">
+                <div class="info-icon">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+
+                <div class="info-content">
+                  <span> City </span>
+
+                  <strong id="profileCity"> Mumbai </strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- =================================================
+             BUSINESS INFORMATION
+        ================================================== -->
+
+          <div class="profile-card">
+            <!-- Card Heading -->
+            <div class="card-title">
+              <div class="title-icon">
+                <i class="fa-solid fa-store"></i>
+              </div>
+
+              <div>
+                <h3>Business Information</h3>
+
+                <p>Your rental business details</p>
+              </div>
+            </div>
+
+            <!-- Information List -->
+            <div class="information-list">
+              <!-- Business Name -->
+              <div class="info-item">
+                <div class="info-icon">
+                  <i class="fa-solid fa-store"></i>
+                </div>
+
+                <div class="info-content">
+                  <span> Business Name </span>
+
+                  <strong id="businessName"> Rahul Motors </strong>
+                </div>
+              </div>
+
+              <!-- Business Type -->
+              <div class="info-item">
+                <div class="info-icon">
+                  <i class="fa-solid fa-briefcase"></i>
+                </div>
+
+                <div class="info-content">
+                  <span> Business Type </span>
+
+                  <strong id="businessType"> Bike Rental Service </strong>
+                </div>
+              </div>
+
+              <!-- Address -->
+              <div class="info-item">
+                <div class="info-icon">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+
+                <div class="info-content">
+                  <span> Business Address </span>
+
+                  <strong id="businessAddress"> Andheri East </strong>
+                </div>
+              </div>
+
+              <!-- City -->
+              <div class="info-item">
+                <div class="info-icon">
+                  <i class="fa-solid fa-city"></i>
+                </div>
+
+                <div class="info-content">
+                  <span> City </span>
+
+                  <strong id="businessCity"> Mumbai </strong>
+                </div>
+              </div>
+
+              <!-- State -->
+              <div class="info-item">
+                <div class="info-icon">
+                  <i class="fa-solid fa-map"></i>
+                </div>
+
+                <div class="info-content">
+                  <span> State </span>
+
+                  <strong id="businessState"> Maharashtra </strong>
+                </div>
+              </div>
+
+              <!-- PIN Code -->
+              <div class="info-item">
+                <div class="info-icon">
+                  <i class="fa-solid fa-location-crosshairs"></i>
+                </div>
+
+                <div class="info-content">
+                  <span> PIN Code </span>
+
+                  <strong id="businessPin"> 400069 </strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- =================================================
+           3. ACCOUNT INFORMATION
+      ================================================== -->
+
+        <div class="profile-card account-card">
+          <!-- Card Heading -->
+          <div class="card-title">
+            <div class="title-icon">
+              <i class="fa-solid fa-user-shield"></i>
+            </div>
+
+            <div>
+              <h3>Account Information</h3>
+
+              <p>Your vendor account details</p>
+            </div>
+          </div>
+
+          <!-- Account Information Grid -->
+          <div class="account-grid">
+            <!-- Vendor ID -->
+            <div class="account-item">
+              <span> Vendor ID </span>
+
+              <strong id="accountVendorId"> V001 </strong>
+            </div>
+
+            <!-- Account Status -->
+            <div class="account-item">
+              <span> Account Status </span>
+
+              <strong class="account-active">
+                <i class="fa-solid fa-circle"></i>
+
+                Active
+              </strong>
+            </div>
+
+            <!-- Registration Date -->
+            <div class="account-item">
+              <span> Registration Date </span>
+
+              <strong id="registrationDate"> 15 January 2025 </strong>
+            </div>
+
+            <!-- Last Login -->
+            <div class="account-item">
+              <span> Last Login </span>
+
+              <strong id="lastLogin"> Today </strong>
+            </div>
+
+            <!-- Login Email -->
+            <div class="account-item">
+              <span> Login Email </span>
+
+              <strong id="accountEmail"> rahul@gmail.com </strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+    <!-- =====================================================
+       MAIN CONTENT END
+  ====================================================== -->
+
+    <!-- =====================================================
+       JAVASCRIPT
+  ====================================================== -->
+
+    <script src="js/profile.js"></script>
+  </body>
+</html>

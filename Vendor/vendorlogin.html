@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Vendor Login | Bike Rental System</title>
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <!-- Vendor Login CSS -->
+    <link rel="stylesheet" href="css/login.css" />
+  </head>
+
+  <body>
+    <!-- =====================================
+         LOGIN PAGE
+    ====================================== -->
+
+    <main class="login-page">
+      <!-- Left Side -->
+
+      <section class="login-info">
+        <div class="info-content">
+          <div class="brand">
+            <i class="fa-solid fa-motorcycle"></i>
+
+            <h1>Bike Rental System</h1>
+          </div>
+
+          <h2>Welcome, Vendor!</h2>
+
+          <p>
+            Login to your vendor account to manage your bikes, bookings, and
+            rental business.
+          </p>
+
+          <div class="vendor-features">
+            <div class="feature-item">
+              <i class="fa-solid fa-motorcycle"></i>
+
+              <div>
+                <h3>Manage Bikes</h3>
+
+                <p>Add, update, and manage your rental bikes.</p>
+              </div>
+            </div>
+
+            <div class="feature-item">
+              <i class="fa-solid fa-calendar-check"></i>
+
+              <div>
+                <h3>Manage Bookings</h3>
+
+                <p>Check current and past customer bookings.</p>
+              </div>
+            </div>
+
+            <div class="feature-item">
+              <i class="fa-solid fa-chart-line"></i>
+
+              <div>
+                <h3>Track Your Business</h3>
+
+                <p>Keep track of your bikes and rental activity.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================
+             LOGIN FORM
+        ====================================== -->
+
+      <section class="login-container">
+        <div class="login-card">
+          <!-- Login Header -->
+
+          <div class="login-header">
+            <div class="login-icon">
+              <i class="fa-solid fa-user-tie"></i>
+            </div>
+
+            <h2>Vendor Login</h2>
+
+            <p>Login with your Vendor ID and password</p>
+          </div>
+
+          <!-- Error Message -->
+
+          <div class="login-message" id="loginMessage"></div>
+
+          <!-- Login Form -->
+
+          <form id="vendorLoginForm" novalidate>
+            <!-- Vendor ID -->
+
+            <div class="form-group">
+              <label for="vendorId"> Vendor ID </label>
+
+              <div class="input-box">
+                <i class="fa-solid fa-id-card"></i>
+
+                <input
+                  type="text"
+                  id="vendorId"
+                  name="vendorId"
+                  placeholder="Enter Vendor ID"
+                  autocomplete="username"
+                  required
+                />
+              </div>
+
+              <small class="error-text" id="vendorIdError"></small>
+            </div>
+
+            <!-- Password -->
+
+            <div class="form-group">
+              <label for="vendorPassword"> Password </label>
+
+              <div class="input-box">
+                <i class="fa-solid fa-lock"></i>
+
+                <input
+                  type="password"
+                  id="vendorPassword"
+                  name="password"
+                  placeholder="Enter Password"
+                  autocomplete="current-password"
+                  required
+                />
+
+                <button
+                  type="button"
+                  class="password-toggle"
+                  id="passwordToggle"
+                  aria-label="Show password"
+                >
+                  <i class="fa-solid fa-eye" id="passwordIcon"></i>
+                </button>
+              </div>
+
+              <small class="error-text" id="passwordError"></small>
+            </div>
+
+            <!-- Remember / Forgot -->
+
+            <div class="login-options">
+              <label class="remember-me">
+                <input type="checkbox" id="rememberMe" />
+
+                <span> Remember me </span>
+              </label>
+
+              <a href="../ForgotPassword.html"> Forgot Password? </a>
+            </div>
+
+            <!-- Login Button -->
+
+            <button type="submit" class="login-btn">
+              <span> Login </span>
+
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </form>
+
+          <!-- Back to Website -->
+
+          <div class="back-link">
+            <a href="../index.html">
+              <i class="fa-solid fa-arrow-left"></i>
+
+              Back to Website
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Vendor Login JavaScript -->
+
+    <script src="js/login.js"></script>
+  </body>
+</html>
